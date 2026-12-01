@@ -46,8 +46,8 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"Roboto Mono"}</style>
       
     
     
@@ -351,6 +351,17 @@
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#whats-new-in-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What's new in 2026
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#choose-your-path" class="md-nav__link">
@@ -1355,6 +1366,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#whats-new-in-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What's new in 2026
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#choose-your-path" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1424,27 +1446,9 @@
                 
                   
 
-  <nav class="md-tags" >
-    
-      
-      
-      
-      
-        <a href="tags/#tag:current" class="md-tag">Current</a>
-      
-    
-      
-      
-      
-      
-        <a href="tags/#tag:overview" class="md-tag">Overview</a>
-      
-    
-  </nav>
 
 
-
-<div class="hpc-hero">
+<div class="hpc-hero hpc-hero--users">
 <h1 id="the-cluster-explained">The cluster, explained.<a class="headerlink" href="#the-cluster-explained" title="Permanent link">&para;</a></h1>
 <p><strong>Functional Genomics Lab · HPC</strong> — five compute nodes plus a GPU node
 (six nodes total): 480 cores, 3.4 TB of RAM, two V100 GPUs dedicated to the lab's AI service,
@@ -1463,63 +1467,49 @@ plain browser.</p>
 <span class="hpc-pill hpc-pill--ok">🖥️ Web portal</span>
 </div>
 </div>
-<p><span class="hpc-pill hpc-pill--ok">Nightly evidence: 2026-12-01 · compute* up 6 idle interactive up 4 idle</span></p>
-<h2 id="choose-your-path">Choose your path<a class="headerlink" href="#choose-your-path" title="Permanent link">&para;</a></h2>
-<div class="grid cards">
+<h3 id="whats-new-in-2026">What's new in 2026<a class="headerlink" href="#whats-new-in-2026" title="Permanent link">&para;</a></h3>
+<div class="hpc-whatsnew">
+<a class="hpc-pill hpc-pill--new" href="interactive/portal.md">🖥️ Web portal (OnDemand)</a>
+<a class="hpc-pill hpc-pill--new" href="interactive/apps.md">🧩 8 interactive apps</a>
+<a class="hpc-pill hpc-pill--new" href="ai/index.md">🤖 AI models on the cluster</a>
+<a class="hpc-pill hpc-pill--new" href="interactive/x11.md">📈 X11 from any node</a>
+<a class="hpc-pill hpc-pill--new" href="interactive/apps.md#ucsf-chimerax">🔬 CryoSPARC &amp; ChimeraX</a>
+<a class="hpc-pill hpc-pill--new" href="software/ribodetector.md">🧬 RiboDetector (rRNA)</a>
+</div>
+
+<h3 id="choose-your-path">Choose your path<a class="headerlink" href="#choose-your-path" title="Permanent link">&para;</a></h3>
+<div class="grid cards hpc-pathcards">
 <ul>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m13.13 22.19-1.63-3.83c1.57-.58 3.04-1.36 4.4-2.27zM5.64 12.5l-3.83-1.63 6.1-2.77C7 9.46 6.22 10.93 5.64 12.5M21.61 2.39S16.66.269 11 5.93c-2.19 2.19-3.5 4.6-4.35 6.71-.28.75-.09 1.57.46 2.13l2.13 2.12c.55.56 1.37.74 2.12.46A19.1 19.1 0 0 0 18.07 13c5.66-5.66 3.54-10.61 3.54-10.61m-7.07 7.07c-.78-.78-.78-2.05 0-2.83s2.05-.78 2.83 0c.77.78.78 2.05 0 2.83s-2.05.78-2.83 0m-5.66 7.07-1.41-1.41zM6.24 22l3.64-3.64c-.34-.09-.67-.24-.97-.45L4.83 22zM2 22h1.41l4.77-4.76-1.42-1.41L2 20.59zm0-2.83 4.09-4.08c-.21-.3-.36-.62-.45-.97L2 17.76z"/></svg></span> <strong>I'm new to the cluster</strong></li>
 </ul>
 <hr />
-<p>Go from zero to your first Slurm job in about 30 minutes.</p>
-<ol>
-<li><a href="getting-started/">Set up &amp; log in</a></li>
-<li><a href="getting-started/first-job/">Run your first job</a></li>
-<li>
-<p><a href="storage/">Learn where data lives</a></p>
-</li>
-<li>
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2m-5.15 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56M14.34 14H9.66c-.1-.66-.16-1.32-.16-2s.06-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2M12 19.96c-.83-1.2-1.5-2.53-1.91-3.96h3.82c-.41 1.43-1.08 2.76-1.91 3.96M8 8H5.08A7.92 7.92 0 0 1 9.4 4.44C8.8 5.55 8.35 6.75 8 8m-2.92 8H8c.35 1.25.8 2.45 1.4 3.56A8 8 0 0 1 5.08 16m-.82-2C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2M12 4.03c.83 1.2 1.5 2.54 1.91 3.97h-3.82c.41-1.43 1.08-2.77 1.91-3.97M18.92 8h-2.95a15.7 15.7 0 0 0-1.38-3.56c1.84.63 3.37 1.9 4.33 3.56M12 2C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg></span> <strong>I want to work in a browser</strong></p>
-</li>
-</ol>
+<p>From zero to your first job in about 30 minutes.</p>
+<p><a class="md-button md-button--primary" href="getting-started/index.md">Start here →</a></p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2m-5.15 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56M14.34 14H9.66c-.1-.66-.16-1.32-.16-2s.06-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2M12 19.96c-.83-1.2-1.5-2.53-1.91-3.96h3.82c-.41 1.43-1.08 2.76-1.91 3.96M8 8H5.08A7.92 7.92 0 0 1 9.4 4.44C8.8 5.55 8.35 6.75 8 8m-2.92 8H8c.35 1.25.8 2.45 1.4 3.56A8 8 0 0 1 5.08 16m-.82-2C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2M12 4.03c.83 1.2 1.5 2.54 1.91 3.97h-3.82c.41-1.43 1.08-2.77 1.91-3.97M18.92 8h-2.95a15.7 15.7 0 0 0-1.38-3.56c1.84.63 3.37 1.9 4.33 3.56M12 2C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg></span> <strong>I want to work in a browser</strong></li>
+</ul>
 <hr />
-<p>No SSH needed: terminal, file manager, jobs, and desktop apps from any
-  campus browser — or your phone.</p>
-<ol>
-<li><a href="interactive/portal/">The web portal (OnDemand)</a></li>
-<li><a href="interactive/apps/">Interactive apps</a></li>
-<li>
-<p><a href="ai/">AI models on the cluster</a></p>
-</li>
-<li>
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m22.7 19-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4"/></svg></span> <strong>I want more power</strong></p>
-</li>
-</ol>
+<p>Terminal, files, jobs and desktop apps from any campus browser — no SSH,
+  works from a phone.</p>
+<p><a class="md-button md-button--primary" href="interactive/portal.md">Open the portal guide →</a></p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m22.7 19-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4"/></svg></span> <strong>I want more power</strong></li>
+</ul>
 <hr />
-<p>Bigger jobs, smarter software, and tricks that survive real workloads.</p>
-<ol>
-<li><a href="jobs/generator/">Job script generator</a></li>
-<li><a href="ai/">AI models on the cluster</a></li>
-<li>
-<p><a href="best_practices/performance/">Practical performance</a></p>
-</li>
-<li>
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5z"/></svg></span> <strong>I hit trouble</strong></p>
-</li>
-</ol>
+<p>Bigger jobs, AI-assisted analysis, and tricks that survive real workloads.</p>
+<p><a class="md-button md-button--primary" href="jobs/generator.md">Generate a job script →</a></p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5z"/></svg></span> <strong>I hit trouble</strong></li>
+</ul>
 <hr />
-<p>Lost data, stuck jobs, mysterious errors — start here.</p>
-<ol>
-<li><a href="help/">Help and support</a></li>
-<li><a href="best_practices/backups/">Backup wisdom</a></li>
-<li><a href="best_practices/slurm/">Reliable Slurm jobs</a></li>
-</ol>
+<p>Lost data, stuck jobs, mysterious errors — a checklist before you panic.</p>
+<p><a class="md-button md-button--primary" href="help.md">Get help →</a></p>
 </div>
-<h2 id="the-cluster-right-now">The cluster right now<a class="headerlink" href="#the-cluster-right-now" title="Permanent link">&para;</a></h2>
-<p><em>Snapshot pending — the nightly refresh on master generates this table from a live <code>sinfo</code> capture (first live run after 2026-09-27 02:15 IST).</em></p>
-<blockquote>
-<p>Active Slurm jobs: n/a · partitions: compute, gpu</p>
-</blockquote>
-<h2 id="where-your-data-lives">Where your data lives<a class="headerlink" href="#where-your-data-lives" title="Permanent link">&para;</a></h2>
+<h3 id="the-cluster-right-now">The cluster right now<a class="headerlink" href="#the-cluster-right-now" title="Permanent link">&para;</a></h3>
+<p><span class="hpc-pill hpc-pill--ok">Nightly evidence: 2026-12-01 · compute* up 6 idle interactive up 4 idle</span></p>
+<p>The node-by-node table (CPU and memory state, partitions, storage utilisation)
+is captured live on the nightly refresh and appears here as soon as it lands.</p>
+<h3 id="where-your-data-lives">Where your data lives<a class="headerlink" href="#where-your-data-lives" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -1564,7 +1554,7 @@ scratch or node-local disks can be deleted at any time.</p>
 <p>The durable pool (<code>/nfs_master</code>) is near capacity: tidy old data, and check
 with us before adding large datasets.</p>
 </div>
-<h2 id="how-work-flows-here">How work flows here<a class="headerlink" href="#how-work-flows-here" title="Permanent link">&para;</a></h2>
+<h3 id="how-work-flows-here">How work flows here<a class="headerlink" href="#how-work-flows-here" title="Permanent link">&para;</a></h3>
 <div class="hpc-steps">
 <ol>
 <li><strong>Log in</strong> to <code>master</code> (or open the <a href="interactive/portal/">web portal</a>) — prepare scripts and inputs</li>
@@ -1574,7 +1564,7 @@ with us before adding large datasets.</p>
 <li><strong>Save</strong> results to durable NFS — scratch is not storage</li>
 </ol>
 </div>
-<h2 id="go-deeper">Go deeper<a class="headerlink" href="#go-deeper" title="Permanent link">&para;</a></h2>
+<h3 id="go-deeper">Go deeper<a class="headerlink" href="#go-deeper" title="Permanent link">&para;</a></h3>
 <div class="grid cards hpc-compact">
 <ul>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2m-5.15 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56M14.34 14H9.66c-.1-.66-.16-1.32-.16-2s.06-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2M12 19.96c-.83-1.2-1.5-2.53-1.91-3.96h3.82c-.41 1.43-1.08 2.76-1.91 3.96M8 8H5.08A7.92 7.92 0 0 1 9.4 4.44C8.8 5.55 8.35 6.75 8 8m-2.92 8H8c.35 1.25.8 2.45 1.4 3.56A8 8 0 0 1 5.08 16m-.82-2C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2M12 4.03c.83 1.2 1.5 2.54 1.91 3.97h-3.82c.41-1.43 1.08-2.77 1.91-3.97M18.92 8h-2.95a15.7 15.7 0 0 0-1.38-3.56c1.84.63 3.37 1.9 4.33 3.56M12 2C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg></span> <strong><a href="interactive/portal/">The web portal</a></strong> — terminal, files and jobs from a browser</li>
@@ -1614,7 +1604,7 @@ password-protected — see <a href="help/">Help and support</a> if you need it.<
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 18:24:29 IST">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 21:43:53 IST">December 1, 2026</span>
   </span>
 
     
@@ -1704,6 +1694,8 @@ password-protected — see <a href="help/">Help and support</a> if you need it.<
         <script src="js/stale.js"></script>
       
         <script src="js/job-generator.js"></script>
+      
+        <script src="js/hpc-home.js"></script>
       
     
   </body>

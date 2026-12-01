@@ -164,7 +164,8 @@
 .hpc-hero--users {
   background:
     radial-gradient(1200px 400px at 85% -10%, rgba(212,175,55,.20), transparent 60%),
-    linear-gradient(135deg, var(--hpc-maroon-deep) 0%, var(--hpc-maroon) 50%, #8e2f3d 120%) !important;
+    linear-gradient(100deg, rgba(74,16,24,.97) 0%, rgba(124,29,46,.93) 42%, rgba(142,47,61,.68) 72%, rgba(142,47,61,.42) 100%),
+    url(../assets/hpc-genomics-hero.jpg) center right / cover no-repeat !important;
 }
 .hpc-alerts {
   border: 1px dashed rgba(178, 106, 0, .55);
@@ -219,3 +220,72 @@ body { display: flex; flex-direction: column; }
 .md-container { flex: 1 0 auto; width: 100%; }
 footer.md-footer { flex-shrink: 0; }
 @media print { body { display: block; } }
+
+/* ============================================================
+   v4 (2026-12-01) — design-audit pass: landing-page treatment
+   ============================================================ */
+
+/* ---------- What's-new chip strip ---------- */
+.hpc-whatsnew { margin: 0 0 1.9rem; }
+.hpc-whatsnew::before {
+  content: "The cluster got a 2026 refresh — here is what that means for you:";
+  display: block; font-weight: 700; font-size: .95em;
+  color: var(--hpc-maroon); margin-bottom: .5rem;
+}
+[data-md-color-scheme="slate"] .hpc-whatsnew::before { color: var(--hpc-brass); }
+.hpc-pill--new {
+  display: inline-block;
+  padding: .34rem .85rem; margin: .22rem .4rem .22rem 0;
+  border-radius: 999px; font-size: .8em; font-weight: 700;
+  color: var(--hpc-maroon);
+  background: linear-gradient(135deg, rgba(124,29,46,.10), rgba(185,140,47,.14));
+  border: 1px solid rgba(124,29,46,.35);
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+a.hpc-pill--new:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, rgba(124,29,46,.2), rgba(185,140,47,.28));
+  box-shadow: 0 6px 16px rgba(124,29,46,.25);
+}
+[data-md-color-scheme="slate"] .hpc-pill--new {
+  color: #d4af37;
+  background: rgba(212,175,55,.10);
+  border-color: rgba(212,175,55,.4);
+}
+[data-md-color-scheme="slate"] a.hpc-pill--new:hover { background: rgba(212,175,55,.2); }
+
+/* ---------- Landing page (home): sections read as chapters, not docs ---------- */
+/* .hpc-home is added to <body> by js/hpc-home.js on the landing route only */
+/* hide the docs "Table of contents" rail on the landing route (backstop for
+   the [hidden] attribute set by js/hpc-home.js) */
+.hpc-home .md-sidebar--secondary { display: none !important; }
+
+.hpc-home .md-typeset h3 {
+  font-size: 1.45em;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  color: var(--hpc-maroon);
+  margin-top: 2.6rem;
+  padding-bottom: .35rem;
+  border-bottom: 2px solid rgba(124,29,46,.18);
+}
+[data-md-color-scheme="slate"] .hpc-home .md-typeset h3 {
+  color: #d4af37;
+  border-bottom-color: rgba(212,175,55,.3);
+}
+.hpc-home .md-typeset .hpc-hero + * { margin-top: 0; }
+
+/* Path cards: icon line + single CTA */
+.md-typeset .grid.cards.hpc-pathcards > ul > li { padding: 1.4rem 1.4rem 1.2rem; }
+.md-typeset .grid.cards.hpc-pathcards > ul > li > p:first-child { font-size: 1.2em; }
+.md-typeset .grid.cards.hpc-pathcards .md-button { margin-top: .9rem; }
+.md-typeset .grid.cards.hpc-pathcards .md-button--primary {
+  background: var(--hpc-maroon); border-color: var(--hpc-maroon); color: #fff;
+}
+.md-typeset .grid.cards.hpc-pathcards .md-button--primary:hover {
+  background: var(--hpc-maroon-deep);
+}
+[data-md-color-scheme="slate"] .md-typeset .grid.cards.hpc-pathcards .md-button--primary {
+  background: var(--hpc-brass); border-color: var(--hpc-brass); color: #241a05;
+}
