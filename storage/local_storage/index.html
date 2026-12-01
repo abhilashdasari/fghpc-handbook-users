@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software.">
+        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software, web apps and in-cluster AI.">
       
       
         <meta name="author" content="Functional Genomics Laboratory">
@@ -328,6 +328,8 @@
       
         
           
+        
+      
         
       
         
@@ -750,10 +752,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#cpu-node-layout" class="md-nav__link">
+  <a href="#node-by-node" class="md-nav__link">
     <span class="md-ellipsis">
       
-        CPU-node layout
+        Node by node
       
     </span>
   </a>
@@ -761,10 +763,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#device-to-mount-mapping" class="md-nav__link">
+  <a href="#what-local-buys-you" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Device-to-mount mapping
+        What "local" buys you
       
     </span>
   </a>
@@ -772,10 +774,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#inventory-utilization-snapshot" class="md-nav__link">
+  <a href="#the-safe-job-pattern" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Inventory utilization snapshot
+        The safe job pattern
       
     </span>
   </a>
@@ -783,10 +785,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#gpu-node-layout" class="md-nav__link">
+  <a href="#check-whats-free-on-a-node" class="md-nav__link">
     <span class="md-ellipsis">
       
-        GPU-node layout
+        Check what's free on a node
       
     </span>
   </a>
@@ -794,10 +796,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#safe-job-pattern" class="md-nav__link">
+  <a href="#device-to-mount-mapping-admin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Safe job pattern
+        Device-to-mount mapping (admin)
       
     </span>
   </a>
@@ -805,10 +807,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#health-checks" class="md-nav__link">
+  <a href="#gpunode1-node4-backing-detail" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Health checks
+        gpunode1 / node4 backing detail
       
     </span>
   </a>
@@ -874,7 +876,7 @@
   <span class="md-ellipsis">
     
   
-    Using GPUs
+    The cluster's GPUs
   
 
     
@@ -898,13 +900,11 @@
     
       
         
+      
+        
+      
+        
           
-        
-      
-        
-      
-        
-      
         
       
         
@@ -933,14 +933,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../best_practices/" class="md-nav__link ">
+            <a href="../../ai/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Field-tested tips
+    Interactive & AI
   
 
     
@@ -959,6 +959,206 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Interactive & AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/portal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The web portal (OnDemand)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/x11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plot from any node (X11)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../software/ribodetector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RiboDetector (rRNA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../best_practices/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Field-tested tips
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1041,34 +1241,6 @@
     
   
     Reliable Slurm jobs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../best_practices/gpu/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Responsible GPU use
   
 
     
@@ -1208,10 +1380,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#cpu-node-layout" class="md-nav__link">
+  <a href="#node-by-node" class="md-nav__link">
     <span class="md-ellipsis">
       
-        CPU-node layout
+        Node by node
       
     </span>
   </a>
@@ -1219,10 +1391,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#device-to-mount-mapping" class="md-nav__link">
+  <a href="#what-local-buys-you" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Device-to-mount mapping
+        What "local" buys you
       
     </span>
   </a>
@@ -1230,10 +1402,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#inventory-utilization-snapshot" class="md-nav__link">
+  <a href="#the-safe-job-pattern" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Inventory utilization snapshot
+        The safe job pattern
       
     </span>
   </a>
@@ -1241,10 +1413,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#gpu-node-layout" class="md-nav__link">
+  <a href="#check-whats-free-on-a-node" class="md-nav__link">
     <span class="md-ellipsis">
       
-        GPU-node layout
+        Check what's free on a node
       
     </span>
   </a>
@@ -1252,10 +1424,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#safe-job-pattern" class="md-nav__link">
+  <a href="#device-to-mount-mapping-admin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Safe job pattern
+        Device-to-mount mapping (admin)
       
     </span>
   </a>
@@ -1263,10 +1435,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#health-checks" class="md-nav__link">
+  <a href="#gpunode1-node4-backing-detail" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Health checks
+        gpunode1 / node4 backing detail
       
     </span>
   </a>
@@ -1298,157 +1470,47 @@ only on that host and is not automatically copied to shared storage.</p>
 <p>A result left only under <code>/DATA</code> or <code>/NVME_DATA*</code> can become unavailable when
 that worker is down and may be lost during repair, reformatting, or cleanup.</p>
 </div>
-<h2 id="cpu-node-layout">CPU-node layout<a class="headerlink" href="#cpu-node-layout" title="Permanent link">&para;</a></h2>
-<p>All three CPU workers contain the same logical tiers, although Linux NVMe device
-numbers differ by host.</p>
-<table>
-<thead>
-<tr>
-<th>Mountpoint</th>
-<th style="text-align: right;">Approximate size</th>
-<th>Filesystem</th>
-<th>Intended use</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>/DATA</code></td>
-<td style="text-align: right;">73 TiB</td>
-<td>ext4 on RAID-controller virtual disk</td>
-<td>large node-local staging and intermediates</td>
-</tr>
-<tr>
-<td><code>/NVME_DATA1</code></td>
-<td style="text-align: right;">3.5 TiB</td>
-<td>ext4</td>
-<td>high-I/O temporary work</td>
-</tr>
-<tr>
-<td><code>/NVME_DATA2</code></td>
-<td style="text-align: right;">3.5 TiB</td>
-<td>ext4</td>
-<td>high-I/O temporary work</td>
-</tr>
-<tr>
-<td><code>/NVME_DATA3</code></td>
-<td style="text-align: right;">916 GiB</td>
-<td>ext4</td>
-<td>additional local working space</td>
-</tr>
-<tr>
-<td><code>/</code></td>
-<td style="text-align: right;">about 898 GiB</td>
-<td>XFS on separate 1 TB NVMe</td>
-<td>operating system; not project scratch</td>
-</tr>
-</tbody>
-</table>
-<h2 id="device-to-mount-mapping">Device-to-mount mapping<a class="headerlink" href="#device-to-mount-mapping" title="Permanent link">&para;</a></h2>
-<p>Do not copy raw <code>/dev/nvmeXnY</code> assumptions between workers:</p>
+<h2 id="node-by-node">Node by node<a class="headerlink" href="#node-by-node" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
 <th>Host</th>
-<th>Root device</th>
-<th><code>/NVME_DATA1</code></th>
-<th><code>/NVME_DATA2</code></th>
-<th><code>/NVME_DATA3</code></th>
+<th>Local storage</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>node1</code></td>
-<td><code>nvme0n1p4</code></td>
-<td><code>nvme2n1p1</code></td>
-<td><code>nvme3n1p1</code></td>
-<td><code>nvme1n1p1</code></td>
+<td><code>node1</code> – <code>node3</code></td>
+<td><code>/DATA</code> (~73 TB) + <code>/NVME_DATA1</code> (~3.5 TB) + <code>/NVME_DATA2</code> (~3.5 TB) + <code>/NVME_DATA3</code> (~0.9 TB) + OS disk (~0.9 TB, not for data)</td>
 </tr>
 <tr>
-<td><code>node2</code></td>
-<td><code>nvme2n1p4</code></td>
-<td><code>nvme1n1</code></td>
-<td><code>nvme0n1</code></td>
-<td><code>nvme3n1</code></td>
+<td><code>gpunode1</code></td>
+<td><code>/DATA</code> (7.3 TB) — no NVMe devices</td>
 </tr>
 <tr>
-<td><code>node3</code></td>
-<td><code>nvme2n1p4</code></td>
-<td><code>nvme0n1</code></td>
-<td><code>nvme1n1</code></td>
-<td><code>nvme3n1</code></td>
+<td><code>node4</code></td>
+<td><code>/DATA</code> (548 GB) on a single disk — no NVMe tier</td>
+</tr>
+<tr>
+<td><code>node5</code></td>
+<td><strong>none</strong> — stage everything on <code>/nvme</code> or the other nodes' <code>/DATA</code></td>
 </tr>
 </tbody>
 </table>
-<p>Use filesystem UUIDs and mountpoints for persistent configuration. NVMe numbering
-is a discovery result, not a storage identity.</p>
-<h2 id="inventory-utilization-snapshot">Inventory utilization snapshot<a class="headerlink" href="#inventory-utilization-snapshot" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Host</th>
-<th style="text-align: right;"><code>/DATA</code></th>
-<th style="text-align: right;"><code>/NVME_DATA1</code></th>
-<th style="text-align: right;"><code>/NVME_DATA2</code></th>
-<th style="text-align: right;"><code>/NVME_DATA3</code></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>node1</code></td>
-<td style="text-align: right;">78%</td>
-<td style="text-align: right;">66%</td>
-<td style="text-align: right;">1%</td>
-<td style="text-align: right;">1%</td>
-</tr>
-<tr>
-<td><code>node2</code></td>
-<td style="text-align: right;">85%</td>
-<td style="text-align: right;">1%</td>
-<td style="text-align: right;">1%</td>
-<td style="text-align: right;">1%</td>
-</tr>
-<tr>
-<td><code>node3</code></td>
-<td style="text-align: right;">92%</td>
-<td style="text-align: right;">4%</td>
-<td style="text-align: right;">11%</td>
-<td style="text-align: right;">1%</td>
-</tr>
-</tbody>
-</table>
-<p><code>node3:/DATA</code> was already near a critical threshold. These values change; use
-them as evidence of cleanup risk, not current truth.</p>
-<h2 id="gpu-node-layout">GPU-node layout<a class="headerlink" href="#gpu-node-layout" title="Permanent link">&para;</a></h2>
-<p><code>gpunode1</code> has no NVMe devices in the inventory. Its local storage is:</p>
-<table>
-<thead>
-<tr>
-<th>Mountpoint</th>
-<th>Backing storage</th>
-<th style="text-align: right;">Size</th>
-<th>Role</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>/</code></td>
-<td>LVM on a 232 GiB RAID virtual disk</td>
-<td style="text-align: right;">213 GiB</td>
-<td>operating system</td>
-</tr>
-<tr>
-<td><code>/DATA</code></td>
-<td>ext4 on a 7.3 TiB RAID virtual disk</td>
-<td style="text-align: right;">7.3 TiB</td>
-<td>GPU-local staging and scratch</td>
-</tr>
-</tbody>
-</table>
-<p>Do not write GPU workflows that assume <code>/NVME_DATA1</code> exists. Use <code>/DATA</code> and
-stage durable results back to shared storage.</p>
-<h2 id="safe-job-pattern">Safe job pattern<a class="headerlink" href="#safe-job-pattern" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>1. Create a job-specific local directory.
-2. Copy or link the required shared inputs.
+<p>On node4 and node5 you can also mount the other nodes' <code>/DATA</code> (they are
+exported over the admin network) — useful for reading data a big-three node
+wrote, but at 1 GbE speed: for heavy I/O prefer <code>/nvme</code>.</p>
+<h2 id="what-local-buys-you">What "local" buys you<a class="headerlink" href="#what-local-buys-you" title="Permanent link">&para;</a></h2>
+<ul>
+<li>NVMe (<code>/NVME_DATA1–3</code>): the lowest-latency space on the node — put the
+  hottest intermediate (sorting, indexing) here.</li>
+<li><code>/DATA</code> (big disk): bulk staging that doesn't need NVMe speed.</li>
+<li>Everything local is <strong>single-node</strong>: pin the job (<code>--nodelist=host</code>) or the
+  job may land somewhere the files don't exist.</li>
+</ul>
+<h2 id="the-safe-job-pattern">The safe job pattern<a class="headerlink" href="#the-safe-job-pattern" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>1. Create a job-specific local directory (include the job name/id).
+2. Copy or link the required shared inputs from /nvme or NFS.
 3. Run high-I/O stages locally.
 4. Verify final outputs.
 5. Copy final outputs and logs to shared storage.
@@ -1456,17 +1518,14 @@ stage durable results back to shared storage.</p>
 </code></pre></div>
 <p>Include the Slurm job ID in scratch directory names to prevent two jobs from
 using the same path.</p>
-<h2 id="health-checks">Health checks<a class="headerlink" href="#health-checks" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>PATHNAME<span class="w"> </span><span class="k">in</span><span class="w"> </span>/DATA<span class="w"> </span>/NVME_DATA1<span class="w"> </span>/NVME_DATA2<span class="w"> </span>/NVME_DATA3<span class="p">;</span><span class="w"> </span><span class="k">do</span>
-<span class="w">    </span>findmnt<span class="w"> </span>-T<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$PATHNAME</span><span class="s2">&quot;</span>
-<span class="k">done</span>
-df<span class="w"> </span>-hT<span class="w"> </span>/DATA<span class="w"> </span>/NVME_DATA1<span class="w"> </span>/NVME_DATA2<span class="w"> </span>/NVME_DATA3
-df<span class="w"> </span>-ih<span class="w"> </span>/DATA<span class="w"> </span>/NVME_DATA1<span class="w"> </span>/NVME_DATA2<span class="w"> </span>/NVME_DATA3
-nvme<span class="w"> </span>list
-nvme<span class="w"> </span>smart-log<span class="w"> </span>/dev/nvmeX
+<h2 id="check-whats-free-on-a-node">Check what's free on a node<a class="headerlink" href="#check-whats-free-on-a-node" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>df<span class="w"> </span>-hT<span class="w"> </span>/DATA<span class="w"> </span>/NVME_DATA1<span class="w"> </span>/NVME_DATA2<span class="w"> </span>/NVME_DATA3<span class="w">   </span><span class="c1"># on node1–3</span>
+df<span class="w"> </span>-hT<span class="w"> </span>/DATA<span class="w">                                         </span><span class="c1"># on gpunode1 / node4</span>
+findmnt<span class="w"> </span>-T<span class="w"> </span>/DATA
 </code></pre></div>
-<p>For <code>/DATA</code>, inspect the RAID controller rather than treating the virtual
-<code>/dev/sda</code> device as a single physical disk.</p>
+<p>Utilisation changes with everyone's workloads — check right before a large
+local job, and prefer <code>/nvme</code> if a node-local disk is more than ~80 % full.</p>
+
 
 
 
@@ -1487,7 +1546,7 @@ nvme<span class="w"> </span>smart-log<span class="w"> </span>/dev/nvmeX
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 26, 2026 21:46:03 IST">September 26, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 17:48:12 IST">December 1, 2026</span>
   </span>
 
     

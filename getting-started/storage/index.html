@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software.">
+        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software, web apps and in-cluster AI.">
       
       
         <meta name="author" content="Functional Genomics Laboratory">
@@ -328,6 +328,8 @@
       
         
           
+        
+      
         
       
         
@@ -771,7 +773,7 @@
   <span class="md-ellipsis">
     
   
-    Using GPUs
+    The cluster's GPUs
   
 
     
@@ -795,13 +797,11 @@
     
       
         
+      
+        
+      
+        
           
-        
-      
-        
-      
-        
-      
         
       
         
@@ -830,14 +830,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../best_practices/" class="md-nav__link ">
+            <a href="../../ai/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Field-tested tips
+    Interactive & AI
   
 
     
@@ -856,6 +856,206 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Interactive & AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/portal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The web portal (OnDemand)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/x11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plot from any node (X11)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../software/ribodetector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RiboDetector (rRNA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../best_practices/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Field-tested tips
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -938,34 +1138,6 @@
     
   
     Reliable Slurm jobs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../best_practices/gpu/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Responsible GPU use
   
 
     
@@ -1120,6 +1292,7 @@ storage only for temporary working files that can be recreated.</p>
 <thead>
 <tr>
 <th>Location</th>
+<th>What it is</th>
 <th>Use for</th>
 <th>Do not use for</th>
 </tr>
@@ -1127,32 +1300,56 @@ storage only for temporary working files that can be recreated.</p>
 <tbody>
 <tr>
 <td><code>/home</code></td>
+<td>your home directory (180 GB quota)</td>
 <td>scripts, configuration, and small personal files</td>
 <td>large datasets or heavy job output</td>
 </tr>
 <tr>
+<td><code>/nvme</code> + <code>/nvme_vf</code></td>
+<td>BeeGFS parallel scratch (23.7 TB, ~20× faster than NFS)</td>
+<td>alignments, sorting, heavy pipeline intermediates</td>
+<td>the only copy of anything — <strong>it is never backed up</strong></td>
+</tr>
+<tr>
 <td><code>/nfs_master</code></td>
+<td>durable NFS (174 TB — <strong>near capacity</strong>)</td>
 <td>active project data and workflow outputs</td>
-<td>disposable high-I/O intermediates</td>
+<td>disposable high-I/O intermediates; new very large datasets without asking</td>
 </tr>
 <tr>
 <td><code>/Fungel</code></td>
+<td>durable NFS (212 TB)</td>
 <td>large shared datasets and references</td>
 <td>temporary job scratch</td>
 </tr>
 <tr>
-<td>node-local <code>/DATA</code> or NVMe</td>
-<td>recreatable, high-I/O intermediate files</td>
+<td>node-local <code>/DATA</code></td>
+<td>local disk on node1–3, gpunode1 (and a 548 GB disk on node4; node5 has none)</td>
+<td>recreatable, high-I/O intermediate files on one node</td>
 <td>the only copy of important data</td>
 </tr>
 </tbody>
 </table>
+<div class="admonition note">
+<p class="admonition-title">Near capacity</p>
+<p>The durable pool (<code>/nfs_master</code>) is nearly full: tidy old data, and check
+with the administrator before adding large datasets.</p>
+</div>
 <p>Before starting a job, check available capacity on the filesystem you intend to
 use:</p>
-<div class="highlight"><pre><span></span><code>df<span class="w"> </span>-hT<span class="w"> </span>/home<span class="w"> </span>/nfs_master<span class="w"> </span>/Fungel
+<div class="highlight"><pre><span></span><code>df<span class="w"> </span>-hT<span class="w"> </span>/home<span class="w"> </span>/nvme<span class="w"> </span>/nvme_vf<span class="w"> </span>/nfs_master<span class="w"> </span>/Fungel
 </code></pre></div>
 <p>The full <a href="../../storage/">storage overview</a> explains which paths are
-shared, which are local to a worker, and how they are mounted.</p>
+shared, which are local to a worker, and how they are mounted. A few practical
+notes:</p>
+<ul>
+<li><strong>Stage on <code>/nvme</code></strong> when a job is I/O-heavy, then copy the final results
+  to <code>/nfs_master</code> or <code>/Fungel</code>.</li>
+<li>A job may run on any node — if you use node-local <code>/DATA</code>, pin the job to
+  that node (<code>--nodelist=</code>) or your files won't be where the job is.</li>
+<li>node4/node5 reach the other nodes' <code>/DATA</code> over a 1 GbE link — for
+  I/O-heavy work, prefer <code>/nvme</code> or the big three nodes.</li>
+</ul>
 <p>Next: <a href="../modules/">load software with environment modules</a>.</p>
 
 
@@ -1174,7 +1371,7 @@ shared, which are local to a worker, and how they are mounted.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 26, 2026 21:46:03 IST">September 26, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 17:48:12 IST">December 1, 2026</span>
   </span>
 
     

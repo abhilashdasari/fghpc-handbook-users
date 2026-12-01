@@ -6,14 +6,14 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software.">
+        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software, web apps and in-cluster AI.">
       
       
         <meta name="author" content="Functional Genomics Laboratory">
       
       
       
-        <link rel="prev" href="../gpu/">
+        <link rel="prev" href="../slurm/">
       
       
         <link rel="next" href="../../help/">
@@ -328,6 +328,8 @@
       
         
           
+        
+      
         
       
         
@@ -761,7 +763,7 @@
   <span class="md-ellipsis">
     
   
-    Using GPUs
+    The cluster's GPUs
   
 
     
@@ -770,6 +772,206 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_10" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../ai/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive & AI
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_10" id="__nav_2_10_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Interactive & AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/portal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The web portal (OnDemand)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/x11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plot from any node (X11)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../software/ribodetector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RiboDetector (rRNA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -798,8 +1000,6 @@
       
         
       
-        
-      
     
     
     
@@ -816,7 +1016,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_10" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_11" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -838,14 +1038,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_2_10" id="__nav_2_10_label" tabindex="">
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2_10">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -928,34 +1128,6 @@
     
   
     Reliable Slurm jobs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../gpu/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Responsible GPU use
   
 
     
@@ -1080,10 +1252,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#gpu-jobs" class="md-nav__link">
+  <a href="#gpus-and-ai-work" class="md-nav__link">
     <span class="md-ellipsis">
       
-        GPU jobs
+        GPUs and AI work
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#plotting-from-a-job" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Plotting from a job
       
     </span>
   </a>
@@ -1263,10 +1446,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#gpu-jobs" class="md-nav__link">
+  <a href="#gpus-and-ai-work" class="md-nav__link">
     <span class="md-ellipsis">
       
-        GPU jobs
+        GPUs and AI work
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#plotting-from-a-job" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Plotting from a job
       
     </span>
   </a>
@@ -1313,9 +1507,9 @@
 
 
 <h1 id="performance-is-a-placement-decision">Performance Is a Placement Decision<a class="headerlink" href="#performance-is-a-placement-decision" title="Permanent link">&para;</a></h1>
-<p>Fast hardware cannot rescue a workflow that reads from the wrong storage tier,
-requests unused CPUs, or leaves a GPU waiting for data. Most practical HPC
-performance comes from matching work to the resource that limits it.</p>
+<p>Fast hardware cannot rescue a workflow that reads from the wrong storage tier
+or requests unused CPUs. Most practical HPC performance comes from matching
+work to the resource that limits it.</p>
 <h2 id="find-the-bottleneck-before-tuning">Find the bottleneck before tuning<a class="headerlink" href="#find-the-bottleneck-before-tuning" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1329,7 +1523,7 @@ performance comes from matching work to the resource that limits it.</p>
 <tr>
 <td>CPUs mostly idle, I/O wait high</td>
 <td>storage or data layout</td>
-<td>stage locally, reduce small-file operations</td>
+<td>stage on <code>/nvme</code> or local NVMe, reduce small-file operations</td>
 </tr>
 <tr>
 <td>Memory pressure or OOM</td>
@@ -1342,51 +1536,63 @@ performance comes from matching work to the resource that limits it.</p>
 <td>use the measured efficient thread count</td>
 </tr>
 <tr>
-<td>GPU utilization low</td>
-<td>input pipeline or CPU preprocessing</td>
-<td>stage data, tune loaders, right-size CPUs</td>
+<td>A job on <code>node4</code>/<code>node5</code> feels slow</td>
+<td>1 GbE link, no local scratch</td>
+<td>move to <code>/nvme</code> or pin to <code>node1</code>–<code>node3</code></td>
 </tr>
 <tr>
-<td>One worker is slower</td>
+<td>One worker is slower than its twins</td>
 <td>node-local drift</td>
-<td>compare hardware, thermals, mounts, and configuration</td>
+<td>compare with <code>sinfo</code>/<code>scontrol</code>, tell the administrator</td>
 </tr>
 </tbody>
 </table>
 <p>Tuning without measurement often moves complexity rather than improving
 throughput.</p>
 <h2 id="optimize-the-whole-workflow">Optimize the whole workflow<a class="headerlink" href="#optimize-the-whole-workflow" title="Permanent link">&para;</a></h2>
-<p>A 20% faster alignment step may not matter if sorting, compression, and shared
+<p>A 20 % faster alignment step may not matter if sorting, compression, and shared
 storage dominate runtime. Measure stage durations and optimize the longest or
 most repeated constraint.</p>
 <h2 id="cpu-jobs">CPU jobs<a class="headerlink" href="#cpu-jobs" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Match application threads to allocated CPUs.</li>
-<li>Benchmark representative thread counts; twice the threads rarely means twice
-  the speed.</li>
+<li><strong>Request the threads you actually need.</strong> Every requested CPU is granted up
+  to the per-node ceiling (node1–3: 120 threads / 60 cores + ~980 GB; the GPU
+  node: 64 CPUs / 280 GB; node4: 24 / 35 GB; node5: 32 / 105 GB). The old
+  plateau where jobs silently stalled at half their request is fixed —
+  under-requesting now only costs you speed.</li>
+<li>Match application threads to allocated CPUs; twice the threads rarely means
+  twice the speed.</li>
 <li>Consider total throughput: two efficient jobs may finish more samples than one
   oversized job.</li>
 <li>Keep memory bandwidth and NUMA effects in mind for large in-memory workloads.</li>
 </ul>
 <h2 id="io-heavy-jobs">I/O-heavy jobs<a class="headerlink" href="#io-heavy-jobs" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Stage temporary random-I/O work to local NVMe or scratch.</li>
+<li>Stage temporary random-I/O work on <strong><code>/nvme</code></strong> (BeeGFS, ~900 MB/s, every
+  node) or on a big-three node's local NVMe (<code>/NVME_DATA1–3</code>, pinned with
+  <code>--nodelist=</code>).</li>
 <li>Combine pathological collections of tiny files when the format permits.</li>
 <li>Avoid every array task downloading or copying the same reference.</li>
-<li>Copy only durable outputs back to shared storage.</li>
+<li>Copy only durable outputs back to <code>/nfs_master</code> or <code>/Fungel</code>.</li>
+<li><code>node4</code>/<code>node5</code> have no local scratch and a 1 GbE link — for I/O-heavy work
+  prefer <code>/nvme</code> or the big three nodes.</li>
 </ul>
-<h2 id="gpu-jobs">GPU jobs<a class="headerlink" href="#gpu-jobs" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Measure utilization rather than assuming acceleration.</li>
-<li>Keep data preparation from starving the GPU.</li>
-<li>Request two GPUs only when scaling is demonstrated.</li>
-<li>Compare time-to-result and GPU-hours, not just one kernel's speed.</li>
-</ul>
+<h2 id="gpus-and-ai-work">GPUs and AI work<a class="headerlink" href="#gpus-and-ai-work" title="Permanent link">&para;</a></h2>
+<p>The cluster's GPUs are reserved for the lab's AI service — there is no GPU
+scheduling in Slurm (see <a href="../../cluster/gpu/">The cluster's GPUs</a>). For
+AI-assisted coding, analysis, or long-context document work, use the
+<a href="../../ai/">cluster's AI models</a>: they are pre-wired into VS Code,
+RStudio and DeepSeek Harness, and the fast models answer instantly. CryoSPARC
+(cryo-EM) gets its own GPU-backed app through the <a href="../../interactive/apps/">portal</a>.</p>
+<h2 id="plotting-from-a-job">Plotting from a job<a class="headerlink" href="#plotting-from-a-job" title="Permanent link">&para;</a></h2>
+<p>Figures from any compute node come straight to your laptop with
+<a href="../../interactive/x11/">X11 forwarding</a> (<code>srun --x11</code>) — or save to a file
+when the figure is huge.</p>
 <h2 id="benchmark-like-an-experiment">Benchmark like an experiment<a class="headerlink" href="#benchmark-like-an-experiment" title="Permanent link">&para;</a></h2>
 <p>Record:</p>
 <ul>
 <li>input dataset and checksum</li>
-<li>software, kernel, driver, and firmware versions</li>
+<li>software and module versions</li>
 <li>job resources and node</li>
 <li>storage source and destination</li>
 <li>elapsed time, CPU efficiency, peak memory, and I/O</li>
@@ -1418,7 +1624,7 @@ an operational improvement.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 26, 2026 21:46:03 IST">September 26, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 17:48:12 IST">December 1, 2026</span>
   </span>
 
     
@@ -1456,7 +1662,7 @@ an operational improvement.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../gpu/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Responsible GPU use">
+          <a href="../slurm/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Reliable Slurm jobs">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1466,7 +1672,7 @@ an operational improvement.</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Responsible GPU use
+                Reliable Slurm jobs
               </div>
             </div>
           </a>

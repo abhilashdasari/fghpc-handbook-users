@@ -10,6 +10,10 @@
 //
 // All wiring is delegated on `document` and registered exactly
 // once, so it works no matter when the generator form appears.
+//
+// Cluster note (2026-12): GPUs are reserved for the lab's AI
+// service and are NOT Slurm-scheduled — the generator therefore
+// has no GPU fields and never emits --gres lines.
 // ============================================================
 (function () {
   'use strict';
@@ -51,8 +55,8 @@
       ? Array.prototype.map.call(modsSel.selectedOptions, function (o) { return o.value; })
           .filter(function (m) { return m !== ''; })
       : [];
-    var gpu = parseInt(val('g_gpu', '0'), 10) || 0;
     var part = val('g_part', 'compute');
+    var needProxy = byId('g_proxy') && byId('g_proxy').checked;
 
     var lines = [];
     lines.push('#!/bin/bash');
@@ -61,7 +65,6 @@
     lines.push('#SBATCH --cpus-per-task=' + (parseInt(val('g_cpus', '8'), 10) || 8));
     lines.push('#SBATCH --mem=' + (parseFloat(val('g_mem', '32')) || 32) + 'G');
     lines.push('#SBATCH --time=' + timeFromHours(val('g_hrs', '24')));
-    if (gpu > 0) lines.push('#SBATCH --gres=gpu:' + gpu);
     lines.push('#SBATCH --output=logs/%x_%j.out');
     lines.push('#SBATCH --error=logs/%x_%j.err');
     lines.push('');
@@ -71,9 +74,12 @@
       lines.push('');
       lines.push('module load ' + mods.join(' '));
     }
-    if (gpu > 0) {
+    if (needProxy) {
       lines.push('');
-      lines.push('# No CUDA/PyTorch modules on the cluster — use conda or singularity --nv for GPU stacks.');
+      lines.push('# Internet egress: Slurm jobs do NOT inherit shell proxy env —');
+      lines.push('# export it here, inline, so this job can reach the outside world.');
+      lines.push('export http_proxy=http://10.10.10.254:8888');
+      lines.push('export https_proxy=http://10.10.10.254:8888');
     }
     lines.push('');
     lines.push('cd "$SLURM_SUBMIT_DIR" || exit 1');
@@ -91,9 +97,10 @@
 
     var warn = [];
     var mem = parseFloat(val('g_mem', '32'));
-    if (mem > 950) warn.push('memory > 950G: only node1-3 have 1 TB; gpunode1 has ~273G.');
-    if (gpu > 0 && part !== 'gpu') warn.push('GPUs requested on compute partition — switch partition (after checking with admin).');
-    if (part === 'gpu') warn.push('gpu partition is currently INACTIVE — coordinate with the admin before submitting.');
+    var cpus = parseInt(val('g_cpus', '8'), 10) || 8;
+    if (mem > 950) warn.push('memory > 950G: only node1–3 have ~1 TB; the GPU node caps at 280 G; node4/node5 at 35 G / 105 G.');
+    if (cpus > 120) warn.push('more than 120 CPUs: node1–3 are the only nodes that allow 120 — asking more means the job waits forever.');
+    if (part === 'interactive') warn.push('interactive partition is what the web-portal apps use — pick compute for your own batch jobs.');
     var note = byId('g_note');
     if (note) {
       note.textContent = warn.join(' ');

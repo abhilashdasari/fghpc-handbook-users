@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software.">
+        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software, web apps and in-cluster AI.">
       
       
         <meta name="author" content="Functional Genomics Laboratory">
@@ -328,6 +328,8 @@
       
         
           
+        
+      
         
       
         
@@ -761,7 +763,7 @@
   <span class="md-ellipsis">
     
   
-    Using GPUs
+    The cluster's GPUs
   
 
     
@@ -785,13 +787,11 @@
     
       
         
+      
+        
+      
+        
           
-        
-      
-        
-      
-        
-      
         
       
         
@@ -820,14 +820,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../best_practices/" class="md-nav__link ">
+            <a href="../ai/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Field-tested tips
+    Interactive & AI
   
 
     
@@ -846,6 +846,206 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Interactive & AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interactive/portal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The web portal (OnDemand)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interactive/apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interactive/x11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plot from any node (X11)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../software/ribodetector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RiboDetector (rRNA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../best_practices/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Field-tested tips
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -928,34 +1128,6 @@
     
   
     Reliable Slurm jobs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../best_practices/gpu/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Responsible GPU use
   
 
     
@@ -1164,9 +1336,11 @@
 
 <div class="hpc-hero hpc-hero--users">
 <h1 id="start-here">📘 Start here.<a class="headerlink" href="#start-here" title="Permanent link">&para;</a></h1>
-<p><strong>Your cluster, your science.</strong> Four nodes, 512 cores, two V100 GPUs and
-386 TB of shared storage are one account away. This path takes you from zero
-to your first job in about 30 minutes.</p>
+<p><strong>Your cluster, your science.</strong> Five compute nodes plus a GPU node — six
+nodes, 480
+cores, 3.4 TB of RAM, 23.7 TB of parallel scratch on top of 386 TB of
+durable storage, and a fleet of free AI models — are one account away. This
+path takes you from zero to your first job in about 30 minutes.</p>
 </div>
 <h2 id="your-path-to-the-first-job">Your path to the first job<a class="headerlink" href="#your-path-to-the-first-job" title="Permanent link">&para;</a></h2>
 <div class="grid cards">
@@ -1175,13 +1349,15 @@ to your first job in about 30 minutes.</p>
 </ul>
 <hr />
 <p>Ask the lab administrator for an HPC account. You will receive a username,
-  a temporary password and SSH access to <code>master</code>.</p>
+  a temporary password and SSH access to <code>master</code> — the same login works in
+  the <a href="../interactive/portal/">web portal</a>.</p>
 <ul>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 7 9.6 8.4l2.6 2.6H2v2h10.2l-2.6 2.6L11 17l5-5zm9 12h-8v2h8c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-8v2h8z"/></svg></span> <strong>Step 1 — Connect</strong></li>
 </ul>
 <hr />
-<p>Log in from your laptop with SSH (or a terminal on Linux/macOS).</p>
-<p>👉 <a href="login/">Connect to the cluster</a></p>
+<p>Log in from your laptop with SSH (or a terminal on Linux/macOS) — or skip
+  straight to the browser.</p>
+<p>👉 <a href="login/">Connect to the cluster</a> · 🖥️ <a href="../interactive/portal/">Work in a browser instead</a></p>
 <ul>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 18v-3h-4v-4h4V8l5 5m1-7h-8l-2-2H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2"/></svg></span> <strong>Step 2 — Move data &amp; learn where it lives</strong></li>
 </ul>
@@ -1198,13 +1374,16 @@ to your first job in about 30 minutes.</p>
 <li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m13.13 22.19-1.63-3.83c1.57-.58 3.04-1.36 4.4-2.27zM5.64 12.5l-3.83-1.63 6.1-2.77C7 9.46 6.22 10.93 5.64 12.5M21.61 2.39S16.66.269 11 5.93c-2.19 2.19-3.5 4.6-4.35 6.71-.28.75-.09 1.57.46 2.13l2.13 2.12c.55.56 1.37.74 2.12.46A19.1 19.1 0 0 0 18.07 13c5.66-5.66 3.54-10.61 3.54-10.61m-7.07 7.07c-.78-.78-.78-2.05 0-2.83s2.05-.78 2.83 0c.77.78.78 2.05 0 2.83s-2.05.78-2.83 0m-5.66 7.07-1.41-1.41zM6.24 22l3.64-3.64c-.34-.09-.67-.24-.97-.45L4.83 22zM2 22h1.41l4.77-4.76-1.42-1.41L2 20.59zm0-2.83 4.09-4.08c-.21-.3-.36-.62-.45-.97L2 17.76z"/></svg></span> <strong>Step 4 — Run your first job</strong></li>
 </ul>
 <hr />
-<p>Write a 10-line Slurm script and let the scheduler do the rest.</p>
+<p>Write a 10-line Slurm script (or let the <a href="../jobs/generator/">job generator</a>
+  write it) and let the scheduler do the rest.</p>
 <p>👉 <a href="first-job/">Your first Slurm job</a></p>
 </div>
 <h2 id="what-you-need-before-starting">What you need before starting<a class="headerlink" href="#what-you-need-before-starting" title="Permanent link">&para;</a></h2>
 <ul>
 <li>an HPC account (username + password)</li>
-<li>an SSH client — terminal on macOS/Linux, Windows Terminal or <a href="https://www.putty.org/">PowerSSH/PuTTY</a> on Windows</li>
+<li>an SSH client — terminal on macOS/Linux, Windows Terminal or
+  <a href="https://www.putty.org/">PowerSSH/PuTTY</a> on Windows — <strong>or nothing at all,
+  if you use the <a href="../interactive/portal/">web portal</a></strong></li>
 <li>basic Linux comfort (<code>cd</code>, <code>ls</code>, <code>mkdir</code>) — the guides explain the rest</li>
 </ul>
 <h2 id="after-the-basics">After the basics<a class="headerlink" href="#after-the-basics" title="Permanent link">&para;</a></h2>
@@ -1225,8 +1404,16 @@ to your first job in about 30 minutes.</p>
 <td><a href="../storage/">Where everything lives</a></td>
 </tr>
 <tr>
-<td>Use the GPUs</td>
-<td><a href="../cluster/gpu/">Using GPUs</a></td>
+<td>Use the cluster's AI models</td>
+<td><a href="../ai/">AI models on the cluster</a></td>
+</tr>
+<tr>
+<td>Plot results from any node</td>
+<td><a href="../interactive/x11/">X11 from any node</a></td>
+</tr>
+<tr>
+<td>Try desktop apps (VS Code, RStudio, …)</td>
+<td><a href="../interactive/apps/">Interactive apps</a></td>
 </tr>
 <tr>
 <td>Work smarter — lab-tested tips</td>
@@ -1264,7 +1451,7 @@ time. The <strong>only copy that survives</strong> is the one on shared NFS stor
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 27, 2026 01:39:22 IST">September 27, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 18:24:29 IST">December 1, 2026</span>
   </span>
 
     

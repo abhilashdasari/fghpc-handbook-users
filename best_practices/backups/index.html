@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software.">
+        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software, web apps and in-cluster AI.">
       
       
         <meta name="author" content="Functional Genomics Laboratory">
@@ -328,6 +328,8 @@
       
         
           
+        
+      
         
       
         
@@ -863,7 +865,7 @@
   <span class="md-ellipsis">
     
   
-    Using GPUs
+    The cluster's GPUs
   
 
     
@@ -887,13 +889,11 @@
     
       
         
+      
+        
+      
+        
           
-        
-      
-        
-      
-        
-      
         
       
         
@@ -922,14 +922,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../" class="md-nav__link ">
+            <a href="../../ai/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Field-tested tips
+    Interactive & AI
   
 
     
@@ -948,6 +948,206 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Interactive & AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/portal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The web portal (OnDemand)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/x11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plot from any node (X11)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../software/ribodetector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RiboDetector (rRNA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Field-tested tips
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1030,34 +1230,6 @@
     
   
     Reliable Slurm jobs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../gpu/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Responsible GPU use
   
 
     
@@ -1271,6 +1443,17 @@
 <h1 id="backups-you-can-actually-restore">Backups You Can Actually Restore<a class="headerlink" href="#backups-you-can-actually-restore" title="Permanent link">&para;</a></h1>
 <p>A backup is not a copy command that once succeeded. It is a tested path from a
 bad event to a usable recovery.</p>
+<div class="admonition danger">
+<p class="admonition-title">Read this first: what the cluster does NOT back up</p>
+<p><strong>Nothing on <code>/nvme</code>, <code>/nvme_vf</code>, or node-local <code>/DATA</code> is ever backed
+up</strong> — scratch can be deleted at any time. The durable filesystems
+(<code>/nfs_master</code>, <code>/Fungel</code>) are a <strong>single live copy</strong>: they survive disk
+faults through RAID/ZFS redundancy, but they are not a historical backup
+and they are not offline. If a result matters, <strong>you keep a second copy</strong>
+(your laptop, a lab drive, a department share). Ambiguity loses data: if
+you believe scratch is backed up while it is disposable, the design has
+already failed for your project.</p>
+</div>
 <h2 id="start-with-failure-not-software">Start with failure, not software<a class="headerlink" href="#start-with-failure-not-software" title="Permanent link">&para;</a></h2>
 <p>Different failures need different protection:</p>
 <table>
@@ -1283,79 +1466,67 @@ bad event to a usable recovery.</p>
 <tbody>
 <tr>
 <td>Accidental deletion</td>
-<td>versioned or snapshot-based recovery</td>
+<td>your own second copy, or a versioned project folder</td>
 </tr>
 <tr>
 <td>Filesystem corruption</td>
 <td>independent copy outside the affected filesystem</td>
 </tr>
 <tr>
-<td>Disk or pool failure</td>
-<td>redundancy plus backup</td>
+<td>Disk failure</td>
+<td>RAID/ZFS redundancy helps availability — it still mirrors deletion</td>
 </tr>
 <tr>
 <td>Master loss</td>
-<td>configuration, state, documentation, and rebuild procedure</td>
+<td>durable data is on <code>master</code>'s disks: a second copy elsewhere is your insurance</td>
 </tr>
 <tr>
 <td>Ransomware or privileged mistake</td>
-<td>isolated/offline or immutable copy</td>
+<td>isolated/offline copy — the cluster is not one</td>
 </tr>
 <tr>
 <td>Scientific irreproducibility</td>
-<td>scripts, metadata, references, and versions</td>
+<td>scripts, metadata, references, and versions, stored with the data</td>
 </tr>
 </tbody>
 </table>
-<p>RAID and ZFS mirrors reduce interruption from device failure. They also mirror
-deletion and corruption. Availability is not historical recovery.</p>
 <h2 id="define-the-promise-per-storage-tier">Define the promise per storage tier<a class="headerlink" href="#define-the-promise-per-storage-tier" title="Permanent link">&para;</a></h2>
-<p>Users must know what is protected:</p>
+<p>What is actually protected today:</p>
 <ul>
-<li><code>/home</code>: which files, frequency, retention, and restore contact</li>
-<li><code>/nfs_master</code>: which active projects qualify and how versions are retained</li>
-<li><code>/Fungel</code>: which archives are independently protected</li>
-<li>local NVMe and <code>/DATA</code>: normally disposable unless explicitly staged out</li>
-<li>cluster configuration: enough material to rebuild services and trust</li>
+<li><code>/home</code> — 180 GB quota, single copy. Treat it as configuration, not archive.</li>
+<li><code>/nfs_master</code> — active projects, single copy, <strong>near capacity</strong>: tidy old
+  data and check with the administrator before adding large datasets.</li>
+<li><code>/Fungel</code> — large shared datasets, single copy; the right home for big
+  reference archives (212 TB, room to grow).</li>
+<li><code>/nvme*</code> and node-local <code>/DATA</code> — <strong>disposable by design</strong>, never backed up.</li>
+<li>Your own copies — the only historical recovery most users have. Use the
+  <a href="../../interactive/portal/">portal's file manager</a> or <code>rsync</code> over SSH to
+  pull results to your machine on a schedule you actually test.</li>
 </ul>
-<div class="admonition danger">
-<p class="admonition-title">Ambiguity loses data</p>
-<p>If a student believes scratch is backed up while administrators believe it
-is disposable, the backup design has already failed.</p>
-</div>
 <h2 id="back-up-operational-knowledge">Back up operational knowledge<a class="headerlink" href="#back-up-operational-knowledge" title="Permanent link">&para;</a></h2>
-<p>Preserve more than data:</p>
-<ul>
-<li>this repository and its history</li>
-<li><code>/etc</code> configurations for Slurm, MUNGE, Chrony, NFS, AutoFS, networking, and
-  relevant systemd overrides</li>
-<li>package, kernel, driver, firmware, and hardware inventory</li>
-<li>Slurm state and accounting material where applicable</li>
-<li>storage layout, UUIDs, exports, permissions, and recovery dependencies</li>
-<li>encryption or credential recovery material under appropriate controls</li>
-</ul>
-<p>Why: terabytes of intact data are difficult to use if nobody can reconstruct
-the identities, mounts, permissions, and services around them.</p>
+<p>Preserve more than data: your scripts, environment (<code>module load</code> lines),
+pipeline versions, and the exact commands that produced a figure. A result
+whose recipe is lost is half a result.</p>
+
+
 <h2 id="test-restores-not-backup-logs">Test restores, not backup logs<a class="headerlink" href="#test-restores-not-backup-logs" title="Permanent link">&para;</a></h2>
 <p>Periodically restore:</p>
 <ol>
-<li>one ordinary user file</li>
+<li>one ordinary user file from your own second copy</li>
 <li>one project directory with permissions</li>
-<li>one configuration file to an isolated location</li>
 <li>one larger dataset sample</li>
 <li>one documented disaster scenario</li>
 </ol>
-<p>Measure recovery time and compare checksums, ownership, ACLs, and usability.</p>
+<p>Measure recovery time and compare checksums, ownership, and usability.</p>
 <h2 id="a-backup-review-should-answer">A backup review should answer<a class="headerlink" href="#a-backup-review-should-answer" title="Permanent link">&para;</a></h2>
 <ul>
 <li>What is included and excluded?</li>
 <li>How old can the recovered copy be?</li>
 <li>How long will restoration take?</li>
-<li>Who can authorize and perform it?</li>
 <li>Is the copy independent of the original failure domain?</li>
 <li>When did a restore last succeed?</li>
 </ul>
-<p>Until those answers are tested, the cluster has a backup hope—not a backup
+<p>Until those answers are tested, the cluster has a backup hope — not a backup
 capability.</p>
 
 
@@ -1377,7 +1548,7 @@ capability.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 26, 2026 21:46:03 IST">September 26, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 17:48:12 IST">December 1, 2026</span>
   </span>
 
     
@@ -1432,13 +1603,13 @@ capability.</p>
         
         
           
-          <a href="../../cluster/gpu/" class="md-footer__link md-footer__link--next" aria-label="Next: Using GPUs">
+          <a href="../../cluster/gpu/" class="md-footer__link md-footer__link--next" aria-label="Next: The cluster&#39;s GPUs">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Using GPUs
+                The cluster's GPUs
               </div>
             </div>
             <div class="md-footer__button md-icon">

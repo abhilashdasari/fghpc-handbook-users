@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software.">
+        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software, web apps and in-cluster AI.">
       
       
         <meta name="author" content="Functional Genomics Laboratory">
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#shared-storage-on-master" class="md-skip">
+        <a href="#shared-storage" class="md-skip">
           Skip to content
         </a>
       
@@ -328,6 +328,8 @@
       
         
           
+        
+      
         
       
         
@@ -733,10 +735,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#master-filesystem-map" class="md-nav__link">
+  <a href="#the-durable-filesystems" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Master filesystem map
+        The durable filesystems
       
     </span>
   </a>
@@ -744,6 +746,18 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#master-filesystem-map-admin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Master filesystem map (admin)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Master filesystem map (admin)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#home-zfs-on-master-autofs-on-workers" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -753,30 +767,19 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#nfs_master" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#nfs_master-and-fungel-identities" class="md-nav__link">
     <span class="md-ellipsis">
       
-        /nfs_master
+        /nfs_master and /Fungel identities
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#fungel" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        /Fungel
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#why-uuids-matter" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -786,19 +789,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#apps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        /apps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#availability-boundary" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -806,6 +798,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -896,7 +893,7 @@
   <span class="md-ellipsis">
     
   
-    Using GPUs
+    The cluster's GPUs
   
 
     
@@ -920,13 +917,11 @@
     
       
         
+      
+        
+      
+        
           
-        
-      
-        
-      
-        
-      
         
       
         
@@ -955,14 +950,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../best_practices/" class="md-nav__link ">
+            <a href="../../ai/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Field-tested tips
+    Interactive & AI
   
 
     
@@ -981,6 +976,206 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Interactive & AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/portal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The web portal (OnDemand)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/x11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plot from any node (X11)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../software/ribodetector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RiboDetector (rRNA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../best_practices/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Field-tested tips
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1063,34 +1258,6 @@
     
   
     Reliable Slurm jobs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../best_practices/gpu/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Responsible GPU use
   
 
     
@@ -1241,10 +1408,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#master-filesystem-map" class="md-nav__link">
+  <a href="#the-durable-filesystems" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Master filesystem map
+        The durable filesystems
       
     </span>
   </a>
@@ -1252,6 +1419,18 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#master-filesystem-map-admin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Master filesystem map (admin)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Master filesystem map (admin)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#home-zfs-on-master-autofs-on-workers" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1261,30 +1440,19 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#nfs_master" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#nfs_master-and-fungel-identities" class="md-nav__link">
     <span class="md-ellipsis">
       
-        /nfs_master
+        /nfs_master and /Fungel identities
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#fungel" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        /Fungel
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#why-uuids-matter" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1294,19 +1462,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#apps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        /apps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#availability-boundary" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1314,6 +1471,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1334,21 +1496,20 @@
 
 
 
-<h1 id="shared-storage-on-master">Shared Storage on Master<a class="headerlink" href="#shared-storage-on-master" title="Permanent link">&para;</a></h1>
-<p><code>master</code> is both the cluster control point and the current shared-storage
-server. Its local filesystems must be healthy before workers attempt NFS mounts.
-The cluster also has a <strong>BeeGFS parallel scratch tier</strong> — two partitions built
-by joining the NVMe disks of <code>node1</code>–<code>node3</code> into striped namespaces that every
-user can use from every node. See the BeeGFS section below.</p>
+<h1 id="shared-storage">Shared Storage<a class="headerlink" href="#shared-storage" title="Permanent link">&para;</a></h1>
+<p><code>master</code> is the cluster's control point <strong>and</strong> its shared-storage server: your
+home directory, the two durable project filesystems and the software tree all
+live on it and are exported to every node. On top of that, the whole cluster
+shares a <strong>BeeGFS parallel scratch tier</strong> — the fastest shared drives you have.</p>
 <h2 id="beegfs-parallel-scratch-nvme-nvme_vf">BeeGFS parallel scratch: <code>/nvme</code> + <code>/nvme_vf</code><a class="headerlink" href="#beegfs-parallel-scratch-nvme-nvme_vf" title="Permanent link">&para;</a></h2>
 <p>The cluster's NVMe disks were joined into <strong>two BeeGFS partitions</strong> — the
-fastest shared drives on the cluster, available to <strong>anyone on any node</strong>:</p>
+fastest shared storage on the cluster, available to <strong>anyone on any node</strong>:</p>
 <table>
 <thead>
 <tr>
 <th>Partition</th>
 <th style="text-align: right;">Capacity</th>
-<th>Speed (measured 1 GiB direct write, single stream, from <code>master</code>, Sep 2026)</th>
+<th>Measured speed (1 GiB write, Sep 2026)</th>
 <th>Role</th>
 </tr>
 </thead>
@@ -1363,126 +1524,67 @@ fastest shared drives on the cluster, available to <strong>anyone on any node</s
 <td><code>/nvme_vf</code></td>
 <td style="text-align: right;">2.7 TB</td>
 <td>~970 MB/s</td>
-<td>the <strong>fastest</strong> shared tier — latency-sensitive and hottest intermediates</td>
+<td>the <strong>fastest</strong> shared tier — latency-sensitive, hottest intermediates</td>
 </tr>
 </tbody>
 </table>
 <ul>
 <li>Backed by the NVMe of <code>node1</code>–<code>node3</code>; management and metadata run on
-  <code>master</code>. All nodes mount both partitions as BeeGFS clients.</li>
+  <code>master</code>. All nodes mount both partitions (node4/node5 over their 1 GbE
+  link — still plenty fast for most work).</li>
 <li>Use them for the fast, throwaway middle of a workflow — anything a pipeline
   creates and discards. They are shared, so large files there are visible to
   all users on all nodes.</li>
-<li>They are <strong>scratch, not storage</strong>: nothing here is backed up, and data can be
-  deleted at any time. Keep the only durable copy of your results on NFS
-  (<code>/nfs_master</code> or <code>/Fungel</code>).</li>
+<li>They are <strong>scratch, not storage</strong>: nothing here is backed up, and data can
+  be deleted at any time. Keep the only durable copy of your results on
+  <code>/nfs_master</code> or <code>/Fungel</code>.</li>
 </ul>
 <p>Quick check:</p>
 <div class="highlight"><pre><span></span><code>df<span class="w"> </span>-hT<span class="w"> </span>/nvme<span class="w"> </span>/nvme_vf
-ls<span class="w"> </span>/nvme
 findmnt<span class="w"> </span>-T<span class="w"> </span>/nvme
 </code></pre></div>
-<h2 id="master-filesystem-map">Master filesystem map<a class="headerlink" href="#master-filesystem-map" title="Permanent link">&para;</a></h2>
+<h2 id="the-durable-filesystems">The durable filesystems<a class="headerlink" href="#the-durable-filesystems" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
 <th>Mountpoint</th>
-<th>Backing storage</th>
-<th>Filesystem</th>
-<th style="text-align: right;">Inventory capacity</th>
-<th>Role</th>
+<th style="text-align: right;">Capacity</th>
+<th>What it's for</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>/</code></td>
-<td>RAID-controller virtual disk, partition 4</td>
-<td>XFS</td>
-<td style="text-align: right;">1.8 TiB</td>
-<td>operating system and <code>/apps</code></td>
-</tr>
-<tr>
-<td><code>/home</code></td>
-<td>ZFS pool <code>homefs</code>, two 3.5 TiB Samsung NVMe members</td>
-<td>ZFS mirror</td>
-<td style="text-align: right;">3.4 TiB usable</td>
-<td>user homes</td>
+<td><code>/home</code> (yours: 180 GB quota)</td>
+<td style="text-align: right;">3.4 TB pool</td>
+<td>user configuration, scripts, small files — auto-mounted per user on every node</td>
 </tr>
 <tr>
 <td><code>/nfs_master</code></td>
-<td>large SMC3108 virtual disk</td>
-<td>ext4</td>
-<td style="text-align: right;">174 TiB</td>
-<td>active shared projects</td>
+<td style="text-align: right;">174 TB — <strong>near capacity</strong></td>
+<td>active projects and workflow outputs; tidy old data, check before adding large datasets</td>
 </tr>
 <tr>
 <td><code>/Fungel</code></td>
-<td>large SMC3108 virtual disk</td>
-<td>ext4</td>
-<td style="text-align: right;">212 TiB</td>
-<td>large shared datasets and archives</td>
+<td style="text-align: right;">212 TB</td>
+<td>large shared datasets, references, archive-oriented storage</td>
+</tr>
+<tr>
+<td><code>/apps</code></td>
+<td style="text-align: right;">on master's root disk</td>
+<td>centrally managed software and modules — read-only for users</td>
 </tr>
 </tbody>
 </table>
-<p>The inventory identifies controller virtual disks but not the underlying disk
-count or RAID level. Do not infer physical redundancy from <code>/dev/sdX</code> or the
-reported virtual-disk size; inspect the RAID controller separately.</p>
-<h2 id="home-zfs-on-master-autofs-on-workers"><code>/home</code>: ZFS on master, AutoFS on workers<a class="headerlink" href="#home-zfs-on-master-autofs-on-workers" title="Permanent link">&para;</a></h2>
-<p>The <code>homefs</code> pool is a mirror of:</p>
-<div class="highlight"><pre><span></span><code>nvme0n1
-nvme1n1
-</code></pre></div>
-<p>ZFS mounts the dataset directly at <code>/home</code> on <code>master</code>. Master must not NFS-mount
-its own <code>/home</code> export over a <code>192.168.x.x</code> address. A self-referential NFS mount
-can hide the real ZFS dataset and can block unrelated systemd services during
-startup.</p>
-<p>Validate:</p>
-<div class="highlight"><pre><span></span><code>zpool<span class="w"> </span>status<span class="w"> </span>homefs
-zfs<span class="w"> </span>list<span class="w"> </span>homefs
-zfs<span class="w"> </span>get<span class="w"> </span>mounted,canmount,mountpoint<span class="w"> </span>homefs
-findmnt<span class="w"> </span>-T<span class="w"> </span>/home
-</code></pre></div>
-<p>Expected source on master: <code>homefs</code>, not <code>192.168.x.2:/home</code>.</p>
-<h2 id="nfs_master"><code>/nfs_master</code><a class="headerlink" href="#nfs_master" title="Permanent link">&para;</a></h2>
-<p>This is the primary active shared project filesystem. The inventory captured it
-at approximately 96% usage, leaving about 8.5 TiB. That is a critical capacity
-condition, not comfortable free space for genomics pipelines whose temporary
-output may exceed their inputs.</p>
-<p>The filesystem is mounted by UUID in <code>/etc/fstab</code>:</p>
-<div class="highlight"><pre><span></span><code>UUID=05daafa6-4248-4af9-9204-9468433879fb /nfs_master ext4 ...
-</code></pre></div>
-<h2 id="fungel"><code>/Fungel</code><a class="headerlink" href="#fungel" title="Permanent link">&para;</a></h2>
-<p>This large ext4 filesystem held approximately 144 TiB of 212 TiB in the
-inventory snapshot. It is intended for large shared datasets, references, and
-archive-oriented storage—not uncontrolled temporary output.</p>
-<p>Its persistent identity is:</p>
-<div class="highlight"><pre><span></span><code>UUID=0c4d4acd-c77e-4bcd-9bcf-36037d372b00 /Fungel ext4 ...
-</code></pre></div>
-<h2 id="why-uuids-matter">Why UUIDs matter<a class="headerlink" href="#why-uuids-matter" title="Permanent link">&para;</a></h2>
-<p>Large RAID virtual disks can change <code>/dev/sda</code> and <code>/dev/sdb</code> ordering after a
-reboot. FGHPC has observed these names swap while the filesystem UUIDs remained
-stable. Mount, diagnose, and document by UUID plus mountpoint—not by assuming
-that <code>/dev/sda</code> always means <code>/nfs_master</code>.</p>
-<div class="highlight"><pre><span></span><code>lsblk<span class="w"> </span>-f
-blkid
-findmnt<span class="w"> </span>-T<span class="w"> </span>/nfs_master
-findmnt<span class="w"> </span>-T<span class="w"> </span>/Fungel
-</code></pre></div>
-<h2 id="apps"><code>/apps</code><a class="headerlink" href="#apps" title="Permanent link">&para;</a></h2>
-<p><code>/apps</code> resides on the master's root filesystem rather than a separate large
-data disk. Workers receive the export as:</p>
-<div class="highlight"><pre><span></span><code>MASTER_DIRECT_IP:/apps → /nfsroot/apps
-</code></pre></div>
-<p>The inventory records the master root at only about 9% usage, but application
-growth still competes with operating-system space. Keep installers, caches, and
-temporary build trees out of <code>/apps</code> unless they are intentionally managed.</p>
-<h2 id="availability-boundary">Availability boundary<a class="headerlink" href="#availability-boundary" title="Permanent link">&para;</a></h2>
-<p>All four shared paths depend on <code>master</code>. The ZFS mirror and RAID controller may
-protect against some device failures, but they do not make the NFS service or
-master node highly available. A master outage removes these shared paths from
-all workers.</p>
-<p>Redundancy is also not backup: deletion, corruption, and administrator mistakes
-can affect the live copy immediately.</p>
+<p>Practical rules:</p>
+<ul>
+<li><strong>Big new work goes to <code>/Fungel</code></strong> while <code>/nfs_master</code> is near full.</li>
+<li>Your home directory is auto-mounted per user on every node — the first
+  command you run in <code>/home/username</code> triggers the mount.</li>
+<li>Deletion is not backup: the live copy is the only copy. If a result matters,
+  keep it on <code>/nfs_master</code> or <code>/Fungel</code> — and if it matters <em>a lot</em>, keep a
+  second copy (see <a href="../../best_practices/backups/">Backup wisdom</a>).</li>
+</ul>
+
 
 
 
@@ -1503,7 +1605,7 @@ can affect the live copy immediately.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 26, 2026 21:46:03 IST">September 26, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 17:48:12 IST">December 1, 2026</span>
   </span>
 
     

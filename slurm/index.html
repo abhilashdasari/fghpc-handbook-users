@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software.">
+        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software, web apps and in-cluster AI.">
       
       
         <meta name="author" content="Functional Genomics Laboratory">
@@ -352,6 +352,8 @@
       
         
       
+        
+      
     
     
     
@@ -588,6 +590,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#the-partitions-on-this-cluster" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The partitions on this cluster
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quality-of-service-what-priority-means-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quality of service (what "priority" means here)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fast-status-check" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -642,17 +666,6 @@
     <span class="md-ellipsis">
       
         See free and busy nodes
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#check-gpu-availability" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Check GPU availability
       
     </span>
   </a>
@@ -902,7 +915,7 @@
   <span class="md-ellipsis">
     
   
-    Using GPUs
+    The cluster's GPUs
   
 
     
@@ -926,13 +939,11 @@
     
       
         
+      
+        
+      
+        
           
-        
-      
-        
-      
-        
-      
         
       
         
@@ -961,14 +972,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../best_practices/" class="md-nav__link ">
+            <a href="../ai/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Field-tested tips
+    Interactive & AI
   
 
     
@@ -987,6 +998,206 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Interactive & AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interactive/portal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The web portal (OnDemand)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interactive/apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interactive/x11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plot from any node (X11)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../software/ribodetector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RiboDetector (rRNA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../best_practices/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Field-tested tips
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1069,34 +1280,6 @@
     
   
     Reliable Slurm jobs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../best_practices/gpu/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Responsible GPU use
   
 
     
@@ -1236,6 +1419,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#the-partitions-on-this-cluster" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The partitions on this cluster
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quality-of-service-what-priority-means-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quality of service (what "priority" means here)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fast-status-check" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1290,17 +1495,6 @@
     <span class="md-ellipsis">
       
         See free and busy nodes
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#check-gpu-availability" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Check GPU availability
       
     </span>
   </a>
@@ -1372,19 +1566,63 @@
 
 
 <h1 id="slurm-jobs-queue-and-free-nodes">Slurm: Jobs, Queue, and Free Nodes<a class="headerlink" href="#slurm-jobs-queue-and-free-nodes" title="Permanent link">&para;</a></h1>
-<p>Use Slurm commands from <code>master</code> to see the live cluster state. The output of
-these commands is the source of truth at the moment you run them; do not rely
-on an old inventory report for job availability.</p>
+<p>Use Slurm commands from <code>master</code> (or the portal's terminal) to see the live
+cluster state. The output of these commands is the source of truth at the
+moment you run them; do not rely on an old inventory report for job
+availability.</p>
 <div class="admonition important">
 <p class="admonition-title">Do not run analysis on <code>master</code></p>
 <p>Use <code>master</code> to inspect Slurm, prepare files, and submit jobs. Run compute
 workloads through Slurm on the execution nodes.</p>
 </div>
+<h2 id="the-partitions-on-this-cluster">The partitions on this cluster<a class="headerlink" href="#the-partitions-on-this-cluster" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Partition</th>
+<th>What it's for</th>
+<th>Nodes</th>
+<th>Max job time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>compute</code> (default)</td>
+<td>batch science jobs</td>
+<td>all six schedulable nodes (<code>node1</code>–<code>node5</code> + <code>gpunode1</code>)</td>
+<td>7 days</td>
+</tr>
+<tr>
+<td><code>interactive</code></td>
+<td>the web-portal apps (Jupyter, VS Code, …)</td>
+<td>node1–3 + the GPU node</td>
+<td>7 days</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Don't submit <code>interactive</code> jobs by hand</strong> — the
+  <a href="../interactive/apps/">portal apps</a> create them for you, with their own
+  quality-of-service.</li>
+<li>A few jobs run on the older 1 GbE nodes (<code>node4</code>/<code>node5</code>): they have no
+  local scratch disks and reach shared storage over a slower link. You rarely
+  need to constrain nodes — Slurm will place your job sensibly — but if your
+  job is very I/O-heavy, prefer the big three: <code>--nodelist=node1,node2,node3</code>.</li>
+<li><strong>No GPU partition.</strong> The GPUs are reserved for the lab's AI service — see
+  <a href="../cluster/gpu/">The cluster's GPUs</a>.</li>
+</ul>
+<h2 id="quality-of-service-what-priority-means-here">Quality of service (what "priority" means here)<a class="headerlink" href="#quality-of-service-what-priority-means-here" title="Permanent link">&para;</a></h2>
+<p>Graduate students are automatically placed in a <strong>PhD queue that has two
+tiers</strong>: when the cluster is busy, "idle" jobs politely yield to "busy"
+ones, and the system flips tiers automatically as load changes. You don't
+configure anything — if your long job is <code>Priority</code>-pending during a crunch,
+it will start again when the cluster relaxes. Everyone else runs in the
+default quality of service.</p>
 <h2 id="fast-status-check">Fast status check<a class="headerlink" href="#fast-status-check" title="Permanent link">&para;</a></h2>
 <p>Run these three commands first:</p>
 <div class="highlight"><pre><span></span><code>sinfo
 squeue
-squeue<span class="w"> </span>-u<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$USER</span><span class="s2">&quot;</span>
+squeue<span class="w"> </span>-u<span class="w"> </span><span class="s2">"</span><span class="nv">$USER</span><span class="s2">"</span>
 </code></pre></div>
 <table>
 <thead>
@@ -1410,19 +1648,19 @@ squeue<span class="w"> </span>-u<span class="w"> </span><span class="s2">&quot;<
 </table>
 <h2 id="see-the-current-jobs-and-queue">See the current jobs and queue<a class="headerlink" href="#see-the-current-jobs-and-queue" title="Permanent link">&para;</a></h2>
 <p>Use this readable queue format:</p>
-<div class="highlight"><pre><span></span><code>squeue<span class="w"> </span>-o<span class="w"> </span><span class="s1">&#39;%.12i %.12P %.24j %.12u %.2t %.10M %.6D %R&#39;</span>
+<div class="highlight"><pre><span></span><code>squeue<span class="w"> </span>-o<span class="w"> </span><span class="s1">'%.12i %.12P %.24j %.12u %.2t %.10M %.6D %R'</span>
 </code></pre></div>
 <p>The columns mean: job ID, partition, job name, user, state, elapsed time,
 number of nodes, and allocated node or pending reason.</p>
 <p><strong>Illustrative example only — not live cluster output:</strong></p>
 <div class="highlight"><pre><span></span><code>       JOBID    PARTITION                     NAME         USER ST    TIME  NODES NODELIST(REASON)
-        1842          cpu                rnaseq-align       maya  R    18:42      1 node1
-        1843          gpu                 train-model      arun PD     0:00      1 (Resources)
+        1842      compute              rnaseq-align       maya  R    18:42      1 node1
+        1843   interactive        jupyter-maya            arun  R     2:05      1 node2
 </code></pre></div>
-<p>In this example, job <code>1842</code> is running on <code>node1</code>. Job <code>1843</code> is waiting
-because the requested resources are not currently available.</p>
+<p>In this example, job <code>1842</code> is a batch job running on <code>node1</code> and job <code>1843</code>
+is a portal-launched Jupyter session on <code>node2</code>.</p>
 <h3 id="show-only-waiting-jobs">Show only waiting jobs<a class="headerlink" href="#show-only-waiting-jobs" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code>squeue<span class="w"> </span>--states<span class="o">=</span>PENDING<span class="w"> </span>-o<span class="w"> </span><span class="s1">&#39;%.12i %.12P %.24j %.12u %.10M %.6D %R&#39;</span>
+<div class="highlight"><pre><span></span><code>squeue<span class="w"> </span>--states<span class="o">=</span>PENDING<span class="w"> </span>-o<span class="w"> </span><span class="s1">'%.12i %.12P %.24j %.12u %.10M %.6D %R'</span>
 </code></pre></div>
 <p>The final column is important. Common reasons are:</p>
 <table>
@@ -1436,12 +1674,12 @@ because the requested resources are not currently available.</p>
 <tbody>
 <tr>
 <td><code>Resources</code></td>
-<td>Requested CPU, memory, GPU, or node resources are busy</td>
+<td>Requested CPU, memory, or node resources are busy</td>
 <td>Wait, or reduce a request only if your workload permits it</td>
 </tr>
 <tr>
 <td><code>Priority</code></td>
-<td>Other jobs are ahead in the scheduler order</td>
+<td>Other jobs are ahead in the scheduler order (incl. the PhD busy/idle tiers)</td>
 <td>Wait; do not repeatedly resubmit the same job</td>
 </tr>
 <tr>
@@ -1458,7 +1696,7 @@ because the requested resources are not currently available.</p>
 </table>
 <h2 id="see-when-a-waiting-job-may-start">See when a waiting job may start<a class="headerlink" href="#see-when-a-waiting-job-may-start" title="Permanent link">&para;</a></h2>
 <p>Ask Slurm for an estimated start time for your pending jobs:</p>
-<div class="highlight"><pre><span></span><code>squeue<span class="w"> </span>--start<span class="w"> </span>-u<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$USER</span><span class="s2">&quot;</span>
+<div class="highlight"><pre><span></span><code>squeue<span class="w"> </span>--start<span class="w"> </span>-u<span class="w"> </span><span class="s2">"</span><span class="nv">$USER</span><span class="s2">"</span>
 </code></pre></div>
 <p>For one job:</p>
 <div class="highlight"><pre><span></span><code>squeue<span class="w"> </span>--start<span class="w"> </span>--jobs<span class="w"> </span>JOB_ID
@@ -1472,12 +1710,12 @@ estimate is available, inspect the <code>Reason=</code> field from <code>scontro
 </code></pre></div>
 <h2 id="see-free-and-busy-nodes">See free and busy nodes<a class="headerlink" href="#see-free-and-busy-nodes" title="Permanent link">&para;</a></h2>
 <p>Start with the partition summary:</p>
-<div class="highlight"><pre><span></span><code>sinfo<span class="w"> </span>-o<span class="w"> </span><span class="s1">&#39;%P %a %l %D %t %C %G&#39;</span>
+<div class="highlight"><pre><span></span><code>sinfo<span class="w"> </span>-o<span class="w"> </span><span class="s1">'%P %a %l %D %t %C %G'</span>
 </code></pre></div>
 <p><strong>Illustrative example only — not live cluster output:</strong></p>
 <div class="highlight"><pre><span></span><code>PARTITION AVAIL TIMELIMIT NODES STATE CPUS(A/I/O/T) GRES
-cpu*         up 2-00:00:00     2 idle 0/256/0/256   (null)
-gpu          up 2-00:00:00     1 mix  32/96/0/128   gpu:2
+compute   up 7-00:00:00     7 idle 0/480/0/480   (null)
+interactive up 7-00:00:00  4 mix  12/444/0/456  (null)
 </code></pre></div>
 <ul>
 <li><code>idle</code> means the node has no allocated Slurm resources.</li>
@@ -1485,9 +1723,11 @@ gpu          up 2-00:00:00     1 mix  32/96/0/128   gpu:2
 <li><code>alloc</code> means all schedulable resources are allocated.</li>
 <li><code>down</code>, <code>drain</code>, or <code>drng</code> mean the node is unavailable for new work.</li>
 <li><code>CPUS(A/I/O/T)</code> means allocated, idle, other, and total CPUs.</li>
+<li>The GRES column shows <code>(null)</code> everywhere: GPUs are not Slurm resources
+  (see <a href="../cluster/gpu/">The cluster's GPUs</a>).</li>
 </ul>
 <p>List individual nodes and their resources:</p>
-<div class="highlight"><pre><span></span><code>sinfo<span class="w"> </span>-N<span class="w"> </span>-o<span class="w"> </span><span class="s1">&#39;%N %T %c %m %G %E&#39;</span>
+<div class="highlight"><pre><span></span><code>sinfo<span class="w"> </span>-N<span class="w"> </span>-o<span class="w"> </span><span class="s1">'%N %T %c %m %G %E'</span>
 </code></pre></div>
 <p>To show only fully idle nodes:</p>
 <div class="highlight"><pre><span></span><code>sinfo<span class="w"> </span>--states<span class="o">=</span>idle<span class="w"> </span>-N
@@ -1498,16 +1738,6 @@ scontrol<span class="w"> </span>show<span class="w"> </span>node<span class="w">
 </code></pre></div>
 <p>Replace <code>NODE_NAME</code> with a name shown by <code>sinfo</code>, such as <code>node1</code> or
 <code>gpunode1</code>.</p>
-<h2 id="check-gpu-availability">Check GPU availability<a class="headerlink" href="#check-gpu-availability" title="Permanent link">&para;</a></h2>
-<p>First list the partitions that actually exist:</p>
-<div class="highlight"><pre><span></span><code>sinfo
-</code></pre></div>
-<p>If <code>gpu</code> is shown as a partition, inspect it with:</p>
-<div class="highlight"><pre><span></span><code>sinfo<span class="w"> </span>-p<span class="w"> </span>gpu
-squeue<span class="w"> </span>-p<span class="w"> </span>gpu
-</code></pre></div>
-<p>Do not assume the partition is named <code>gpu</code>; use the exact partition name shown
-by <code>sinfo</code>.</p>
 <h2 id="follow-one-job">Follow one job<a class="headerlink" href="#follow-one-job" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>squeue<span class="w"> </span>-j<span class="w"> </span>JOB_ID
 scontrol<span class="w"> </span>show<span class="w"> </span>job<span class="w"> </span>JOB_ID
@@ -1519,10 +1749,10 @@ scontrol<span class="w"> </span>show<span class="w"> </span>job<span class="w"> 
 may not be available immediately after job completion.</p>
 <h2 id="handy-daily-commands">Handy daily commands<a class="headerlink" href="#handy-daily-commands" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># My running and waiting jobs</span>
-squeue<span class="w"> </span>-u<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$USER</span><span class="s2">&quot;</span>
+squeue<span class="w"> </span>-u<span class="w"> </span><span class="s2">"</span><span class="nv">$USER</span><span class="s2">"</span>
 
 <span class="c1"># All jobs with useful columns</span>
-squeue<span class="w"> </span>-o<span class="w"> </span><span class="s1">&#39;%.12i %.12P %.24j %.12u %.2t %.10M %.6D %R&#39;</span>
+squeue<span class="w"> </span>-o<span class="w"> </span><span class="s1">'%.12i %.12P %.24j %.12u %.2t %.10M %.6D %R'</span>
 
 <span class="c1"># Only jobs waiting in the queue</span>
 squeue<span class="w"> </span>--states<span class="o">=</span>PENDING
@@ -1531,7 +1761,7 @@ squeue<span class="w"> </span>--states<span class="o">=</span>PENDING
 sinfo
 
 <span class="c1"># Individual node state and resources</span>
-sinfo<span class="w"> </span>-N<span class="w"> </span>-o<span class="w"> </span><span class="s1">&#39;%N %T %c %m %G %E&#39;</span>
+sinfo<span class="w"> </span>-N<span class="w"> </span>-o<span class="w"> </span><span class="s1">'%N %T %c %m %G %E'</span>
 
 <span class="c1"># Reasons for down or drained nodes</span>
 sinfo<span class="w"> </span>-R
@@ -1557,7 +1787,7 @@ sinfo<span class="w"> </span>-R
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 27, 2026 01:39:22 IST">September 27, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 18:24:29 IST">December 1, 2026</span>
   </span>
 
     

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software.">
+        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software, web apps and in-cluster AI.">
       
       
         <meta name="author" content="Functional Genomics Laboratory">
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#fghpc-storage" class="md-skip">
+        <a href="#where-your-data-lives" class="md-skip">
           Skip to content
         </a>
       
@@ -328,6 +328,8 @@
       
         
           
+        
+      
         
       
         
@@ -761,7 +763,7 @@
   <span class="md-ellipsis">
     
   
-    Using GPUs
+    The cluster's GPUs
   
 
     
@@ -785,13 +787,11 @@
     
       
         
+      
+        
+      
+        
           
-        
-      
-        
-      
-        
-      
         
       
         
@@ -820,14 +820,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../best_practices/" class="md-nav__link ">
+            <a href="../ai/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Field-tested tips
+    Interactive & AI
   
 
     
@@ -846,6 +846,206 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Interactive & AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interactive/portal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The web portal (OnDemand)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interactive/apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interactive/x11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plot from any node (X11)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../software/ribodetector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RiboDetector (rRNA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../best_practices/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Field-tested tips
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -928,34 +1128,6 @@
     
   
     Reliable Slurm jobs
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../best_practices/gpu/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Responsible GPU use
   
 
     
@@ -1180,21 +1352,19 @@
 
 
 
-<h1 id="fghpc-storage">FGHPC Storage<a class="headerlink" href="#fghpc-storage" title="Permanent link">&para;</a></h1>
-<p>FGHPC combines large shared filesystems on <code>master</code> with high-capacity local
-disks and NVMe devices on the execution nodes, and a BeeGFS parallel scratch
-filesystem spread across the compute nodes' NVMe. The same pathname can
-therefore mean very different things operationally: durable shared data, an
-AutoFS view, shared scratch, or disposable node-local working space.</p>
+<h1 id="where-your-data-lives">Where Your Data Lives<a class="headerlink" href="#where-your-data-lives" title="Permanent link">&para;</a></h1>
+<p>The cluster combines large durable shared filesystems with very fast parallel
+scratch, plus local disks on most execution nodes. The same pathname can mean
+very different things operationally — so learn this map once and you will
+never lose a result again.</p>
 <div class="admonition important">
-<p class="admonition-title">Current production state</p>
-<p>Durable shared storage uses NFSv4 and AutoFS over dedicated ConnectX-5
-links. <strong>BeeGFS is deployed</strong> (September 2026) as the cluster's parallel
-scratch tier: two filesystems — <code>/nvme</code> (21 TB) and <code>/nvme_vf</code> (2.7 TB) —
-backed by the NVMe of <code>node1</code>–<code>node3</code>, with management and metadata on
-<code>master</code>. Clients are live on <code>master</code> and <code>gpunode1</code>; client mounts on
-<code>node1</code>–<code>node3</code> are still being finalized. BeeGFS is scratch: fast and
-shared, but disposable — never the only copy of your data.</p>
+<p class="admonition-title">Current state (2026)</p>
+<p>Durable shared storage is NFSv4 over the dedicated storage network.
+<strong>BeeGFS is live on every node</strong> as the parallel scratch tier:
+<code>/nvme</code> (21 TB) and <code>/nvme_vf</code> (2.7 TB), backed by the NVMe of
+<code>node1</code>–<code>node3</code> with metadata on <code>master</code>. The 1 GbE nodes (<code>node4</code>/
+<code>node5</code>) mount it over their admin link. BeeGFS is scratch: fast and
+shared, but <strong>disposable</strong> — never the only copy of your data.</p>
 </div>
 <h2 id="storage-at-a-glance">Storage at a glance<a class="headerlink" href="#storage-at-a-glance" title="Permanent link">&para;</a></h2>
 <table>
@@ -1202,143 +1372,120 @@ shared, but disposable — never the only copy of your data.</p>
 <tr>
 <th>Tier</th>
 <th>Location</th>
-<th style="text-align: right;">Capacity in inventory</th>
+<th style="text-align: right;">Capacity</th>
 <th>Visible from</th>
-<th>Primary purpose</th>
+<th>Use it for</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>BeeGFS parallel scratch</strong></td>
-<td><code>/nvme</code> + <code>/nvme_vf</code> (NVMe of <code>node1</code>–<code>node3</code>)</td>
+<td><code>/nvme</code> + <code>/nvme_vf</code></td>
 <td style="text-align: right;">23.7 TB</td>
-<td>all nodes as BeeGFS clients</td>
+<td>every node</td>
 <td>high-throughput intermediates: alignments, sorting, pipeline temp files</td>
 </tr>
 <tr>
-<td>User homes</td>
-<td><code>master:/home</code>, ZFS pool <code>homefs</code></td>
-<td style="text-align: right;">3.4 TiB usable</td>
-<td>master and workers through per-user AutoFS</td>
-<td>user configuration, scripts, small files</td>
+<td>Your home</td>
+<td><code>/home</code> (180 GB per-user quota)</td>
+<td style="text-align: right;">3.4 TB pool</td>
+<td>everywhere (auto-mounted per user)</td>
+<td>scripts, configuration, small personal files</td>
 </tr>
 <tr>
 <td>Active shared data</td>
-<td><code>master:/nfs_master</code></td>
-<td style="text-align: right;">174 TiB</td>
-<td>all workers through NFS</td>
+<td><code>/nfs_master</code> — <strong>near capacity</strong></td>
+<td style="text-align: right;">174 TB</td>
+<td>every node</td>
 <td>active projects and workflow outputs</td>
 </tr>
 <tr>
 <td>Large shared data</td>
-<td><code>master:/Fungel</code></td>
-<td style="text-align: right;">212 TiB</td>
-<td>all workers through NFS</td>
+<td><code>/Fungel</code></td>
+<td style="text-align: right;">212 TB</td>
+<td>every node</td>
 <td>large datasets, references, archive-oriented storage</td>
 </tr>
 <tr>
-<td>Shared applications</td>
-<td><code>master:/apps</code></td>
-<td style="text-align: right;">part of 1.8 TiB root filesystem</td>
-<td>workers at <code>/nfsroot/apps</code> through AutoFS</td>
-<td>centrally managed software and modules</td>
+<td>Shared software</td>
+<td><code>/apps</code> (workers see it at <code>/nfsroot/apps</code>)</td>
+<td style="text-align: right;">on the master's root disk</td>
+<td>every node</td>
+<td>centrally managed modules — don't write here</td>
 </tr>
 <tr>
-<td>CPU-node local RAID</td>
-<td><code>/DATA</code></td>
-<td style="text-align: right;">about 73 TiB per CPU node</td>
+<td>Node-local disk</td>
+<td><code>/DATA</code> on node1–3 and gpunode1; a 548 GB disk on node4</td>
+<td style="text-align: right;">~73 TB each (node4: 548 GB)</td>
 <td>that node only</td>
-<td>large temporary or node-local work</td>
+<td>private fast scratch; <strong>node5 has none</strong></td>
 </tr>
 <tr>
-<td>CPU-node local NVMe</td>
-<td><code>/NVME_DATA1</code>, <code>/NVME_DATA2</code></td>
-<td style="text-align: right;">about 3.5 TiB each</td>
+<td>Node-local NVMe</td>
+<td><code>/NVME_DATA1–3</code> on node1–3</td>
+<td style="text-align: right;">~3.5 TB + ~3.5 TB + ~0.9 TB</td>
 <td>that node only</td>
-<td>high-I/O intermediates</td>
-</tr>
-<tr>
-<td>CPU-node local NVMe</td>
-<td><code>/NVME_DATA3</code></td>
-<td style="text-align: right;">about 916 GiB</td>
-<td>that node only</td>
-<td>additional local working space</td>
-</tr>
-<tr>
-<td>GPU-node local data</td>
-<td><code>gpunode1:/DATA</code></td>
-<td style="text-align: right;">about 7.3 TiB</td>
-<td><code>gpunode1</code> only</td>
-<td>GPU-local staging and temporary data</td>
+<td>hottest I/O intermediates</td>
 </tr>
 </tbody>
 </table>
-<p>Capacities and utilization are inventory snapshots, not quotas or guarantees.
-Always check live values before starting a large workflow.</p>
+<p>Capacities and utilisation are live values that change — always run <code>df</code>
+before a big workflow.</p>
+<div class="admonition note">
+<p class="admonition-title">Near capacity</p>
+<p><code>/nfs_master</code> (174 TB) is nearly full. Tidy old data, and check with the
+administrator before adding large datasets — put big new work on
+<code>/Fungel</code> (212 TB, 68 % used) instead.</p>
+</div>
 <h2 id="how-data-reaches-a-job">How data reaches a job<a class="headerlink" href="#how-data-reaches-a-job" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>                   master
      ┌───────────────────────────────────┐
      │ ZFS /home                         │
-     │ ext4 /nfs_master                  │
-     │ ext4 /Fungel                      │
-     │ XFS / containing /apps            │
+     │ ext4 /nfs_master   (174 TB)      │
+     │ ext4 /Fungel         (212 TB)    │
+     │ /apps                             │
      └───────────────┬───────────────────┘
-                     │ NFSv4 / AutoFS
-          dedicated 192.168.x.0/24 links
-                     │
-       ┌─────────────┼─────────────┬─────────────┐
-       │             │             │             │
-     node1         node2         node3       gpunode1
-   shared mounts + local RAID/NVMe         shared mounts + local /DATA
+                     │ dedicated storage links (NFSv4 / AutoFS)
+       ┌─────────────┼─────────────────┬──────────────┐
+       │             │                 │              │
+     node1         node2             node3        gpunode1
+   local /DATA +   local /DATA +     local /DATA + local /DATA (7.3 TB)
+   NVMe            NVMe              NVMe
+       │                                              │
+       │   node4 (548 GB /DATA)  ·  node5 (no local /DATA)
+       │   reach everything over the 1 GbE admin link,
+       │   including the other nodes' /DATA
+       └──────────────────────────────────────────────┘
+
+     BeeGFS (separate parallel tier, mounted by ALL nodes):
+        /nvme (21 TB) + /nvme_vf (2.7 TB), striped over node1–3 NVMe
 </code></pre></div>
 <p>The master copy is authoritative for shared paths. Local worker storage is not
-automatically synchronized to any other node.</p>
-<p>BeeGFS adds a second, parallel scratch tier on top of the NFS tree. Its
-management and metadata services run on <code>master</code>; the actual bytes live on the
-NVMe of <code>node1</code>–<code>node3</code>, and every node mounts it as a client:</p>
-<div class="highlight"><pre><span></span><code>        master (management + metadata)
-                    │
-   ┌────────────────┼────────────────┐
-   │                │                │
- node1            node2            node3
- NVMe storage     NVMe storage     NVMe storage
-   └────────────────┴────────────────┘
-                    │
-        striped namespace, mounted by all nodes
-        /nvme  (21 TB)   +   /nvme_vf  (2.7 TB)
-</code></pre></div>
+automatically synchronised to any other node — if you use a node-local
+directory, pin the job to that node (<code>--nodelist=</code>).</p>
 <p>Use <code>/nvme</code> and <code>/nvme_vf</code> for the fast, throwaway middle of a workflow —
 intermediates, sorting, alignment — and keep the only durable copy on NFS.</p>
 <h2 id="choose-the-right-page">Choose the right page<a class="headerlink" href="#choose-the-right-page" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="shared_storage/">Shared storage</a>: how <code>/home</code>, <code>/nfs_master</code>, <code>/Fungel</code>,
-  and <code>/apps</code> are built and exported.</li>
-<li><a href="local_storage/">Local worker storage</a>: exact <code>/DATA</code> and NVMe layout by
-  node.</li>
-<li>BeeGFS scratch (<code>/nvme</code>, <code>/nvme_vf</code>): parallel, shared, disposable — see
-  <a href="../best_practices/storage/">data placement</a> for what belongs there.</li>
-<li><a href="mounts/">Mount architecture</a>: NFS sources, AutoFS behavior, dependencies,
-  and validation.</li>
-<li>Capacity and health (monitored by the admin; ask if your job feels slow),
-  ZFS, NVMe, and failure boundaries.</li>
-<li><a href="recovery/">Storage recovery</a>: safe diagnosis after reboot or mount failure.</li>
-<li><a href="../best_practices/storage/">Storage best practices</a>: where researchers
-  should place data and why.</li>
+<li><a href="shared_storage/">Shared storage</a>: how <code>/home</code>, <code>/nfs_master</code> and
+  <code>/Fungel</code> work for you, including the per-user auto-mount behaviour.</li>
+<li><a href="local_storage/">Local worker storage</a>: exact <code>/DATA</code> and NVMe layout per
+  node, and the safe "stage locally, copy back" pattern.</li>
+<li><a href="../best_practices/storage/">Data placement</a>: what belongs where, and why.</li>
 </ul>
+
+
 <h2 id="fast-live-check">Fast live check<a class="headerlink" href="#fast-live-check" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>fghpc<span class="w"> </span>storage
-df<span class="w"> </span>-hT
+<div class="highlight"><pre><span></span><code>df<span class="w"> </span>-hT
 df<span class="w"> </span>-ih
 findmnt<span class="w"> </span>-T<span class="w"> </span>/home
 findmnt<span class="w"> </span>-T<span class="w"> </span>/nfs_master
 findmnt<span class="w"> </span>-T<span class="w"> </span>/Fungel
-findmnt<span class="w"> </span>-T<span class="w"> </span>/apps
 findmnt<span class="w"> </span>-T<span class="w"> </span>/nvme
 beegfs-df
-fghpc<span class="w"> </span>beegfs
 </code></pre></div>
-<p>On workers, trigger AutoFS using a real child path such as <code>/home/USERNAME</code> or
-<code>/nfsroot/apps</code>; checking only <code>/home</code> does not prove a user's NFS mount works.</p>
+<p>On workers, trigger the per-user auto-mount by using a real child path such as
+<code>/home/USERNAME</code> — checking only <code>/home</code> does not prove your home mounted.</p>
 
 
 
@@ -1359,7 +1506,7 @@ fghpc<span class="w"> </span>beegfs
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 28, 2026 13:11:08 IST">September 28, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 17:48:12 IST">December 1, 2026</span>
   </span>
 
     

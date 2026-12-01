@@ -6,17 +6,17 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software.">
+        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software, web apps and in-cluster AI.">
       
       
         <meta name="author" content="Functional Genomics Laboratory">
       
       
       
-        <link rel="prev" href="../slurm/">
+        <link rel="prev" href="../portal/">
       
       
-        <link rel="next" href="../performance/">
+        <link rel="next" href="../../ai/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Responsible GPU use - Functional Genomics HPC — User Guide</title>
+        <title>Interactive apps - Functional Genomics HPC — User Guide</title>
       
     
     
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#make-two-gpus-serve-a-whole-lab" class="md-skip">
+        <a href="#interactive-apps" class="md-skip">
           Skip to content
         </a>
       
@@ -113,7 +113,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Responsible GPU use
+              Interactive apps
             
           </span>
         </div>
@@ -328,6 +328,8 @@
       
         
           
+        
+      
         
       
         
@@ -718,7 +720,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../backups/" class="md-nav__link">
+      <a href="../../best_practices/backups/" class="md-nav__link">
         
   
   
@@ -761,7 +763,7 @@
   <span class="md-ellipsis">
     
   
-    Using GPUs
+    The cluster's GPUs
   
 
     
@@ -787,13 +789,11 @@
     
       
         
+      
+        
+      
+        
           
-        
-      
-        
-      
-        
-      
         
       
         
@@ -820,14 +820,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../" class="md-nav__link ">
+            <a href="../../ai/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Field-tested tips
+    Interactive & AI
   
 
     
@@ -849,85 +849,27 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Field-tested tips
+    Interactive & AI
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
               
-            
-              
                 
   
   
   
   
     <li class="md-nav__item">
-      <a href="../users/" class="md-nav__link">
+      <a href="../portal/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Researcher workflow
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../storage/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Data placement
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../slurm/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reliable Slurm jobs
+    The web portal (OnDemand)
   
 
     
@@ -964,7 +906,7 @@
   <span class="md-ellipsis">
     
   
-    Responsible GPU use
+    Interactive apps
   
 
     
@@ -982,7 +924,7 @@
   <span class="md-ellipsis">
     
   
-    Responsible GPU use
+    Interactive apps
   
 
     
@@ -1008,10 +950,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#why-deliberate-gpu-use-matters" class="md-nav__link">
+  <a href="#jupyterlab" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Why deliberate GPU use matters
+        JupyterLab
       
     </span>
   </a>
@@ -1019,10 +961,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#use-the-gpu-when-the-application-can-prove-it" class="md-nav__link">
+  <a href="#vs-code-with-built-in-ai-assistants" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Use the GPU when the application can prove it
+        VS Code (with built-in AI assistants)
       
     </span>
   </a>
@@ -1030,10 +972,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-allocation-contract" class="md-nav__link">
+  <a href="#rstudio-server-with-posit-assistant" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The allocation contract
+        RStudio Server (with Posit Assistant)
       
     </span>
   </a>
@@ -1041,10 +983,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#feed-the-accelerator-efficiently" class="md-nav__link">
+  <a href="#deepseek-harness-agentic-coding-in-the-browser" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Feed the accelerator efficiently
+        DeepSeek Harness (agentic coding in the browser)
       
     </span>
   </a>
@@ -1052,10 +994,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#after-driver-or-cuda-changes" class="md-nav__link">
+  <a href="#igv" class="md-nav__link">
     <span class="md-ellipsis">
       
-        After driver or CUDA changes
+        IGV
       
     </span>
   </a>
@@ -1063,10 +1005,43 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fair-use-outcome" class="md-nav__link">
+  <a href="#virtual-desktop" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Fair-use outcome
+        Virtual Desktop
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ucsf-chimerax" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UCSF ChimeraX
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cryosparc-cryo-em-processing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CryoSPARC (cryo-EM processing)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#choosing-the-right-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing the right app
       
     </span>
   </a>
@@ -1083,13 +1058,243 @@
               
             
               
+            
+              
                 
   
   
   
   
     <li class="md-nav__item">
-      <a href="../performance/" class="md-nav__link">
+      <a href="../x11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plot from any node (X11)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../software/ribodetector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RiboDetector (rRNA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../best_practices/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Field-tested tips
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Field-tested tips
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../best_practices/users/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Researcher workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../best_practices/storage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data placement
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../best_practices/slurm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reliable Slurm jobs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../best_practices/performance/" class="md-nav__link">
         
   
   
@@ -1208,10 +1413,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#why-deliberate-gpu-use-matters" class="md-nav__link">
+  <a href="#jupyterlab" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Why deliberate GPU use matters
+        JupyterLab
       
     </span>
   </a>
@@ -1219,10 +1424,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#use-the-gpu-when-the-application-can-prove-it" class="md-nav__link">
+  <a href="#vs-code-with-built-in-ai-assistants" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Use the GPU when the application can prove it
+        VS Code (with built-in AI assistants)
       
     </span>
   </a>
@@ -1230,10 +1435,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-allocation-contract" class="md-nav__link">
+  <a href="#rstudio-server-with-posit-assistant" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The allocation contract
+        RStudio Server (with Posit Assistant)
       
     </span>
   </a>
@@ -1241,10 +1446,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#feed-the-accelerator-efficiently" class="md-nav__link">
+  <a href="#deepseek-harness-agentic-coding-in-the-browser" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Feed the accelerator efficiently
+        DeepSeek Harness (agentic coding in the browser)
       
     </span>
   </a>
@@ -1252,10 +1457,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#after-driver-or-cuda-changes" class="md-nav__link">
+  <a href="#igv" class="md-nav__link">
     <span class="md-ellipsis">
       
-        After driver or CUDA changes
+        IGV
       
     </span>
   </a>
@@ -1263,10 +1468,43 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fair-use-outcome" class="md-nav__link">
+  <a href="#virtual-desktop" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Fair-use outcome
+        Virtual Desktop
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ucsf-chimerax" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UCSF ChimeraX
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cryosparc-cryo-em-processing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CryoSPARC (cryo-EM processing)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#choosing-the-right-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing the right app
       
     </span>
   </a>
@@ -1288,61 +1526,146 @@
                 
                   
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <a href="../../tags/#tag:current" class="md-tag">Current</a>
+      
+    
+      
+      
+      
+      
+        <a href="../../tags/#tag:guide" class="md-tag">Guide</a>
+      
+    
+      
+      
+      
+      
+        <a href="../../tags/#tag:ondemand" class="md-tag">OnDemand</a>
+      
+    
+  </nav>
 
 
-<h1 id="make-two-gpus-serve-a-whole-lab">Make Two GPUs Serve a Whole Lab<a class="headerlink" href="#make-two-gpus-serve-a-whole-lab" title="Permanent link">&para;</a></h1>
-<p><code>gpunode1</code> contains two Tesla V100 PCIe 32 GB GPUs. That makes GPU time valuable,
-but it does not make every workload faster.</p>
-<h2 id="why-deliberate-gpu-use-matters">Why deliberate GPU use matters<a class="headerlink" href="#why-deliberate-gpu-use-matters" title="Permanent link">&para;</a></h2>
-<p>A CPU-only program placed on the GPU node occupies scarce scheduling capacity
-without using the accelerators. An oversized GPU request can block both devices.
-A job that repeatedly reloads terabytes over NFS may spend more time waiting for
-data than computing.</p>
-<h2 id="use-the-gpu-when-the-application-can-prove-it">Use the GPU when the application can prove it<a class="headerlink" href="#use-the-gpu-when-the-application-can-prove-it" title="Permanent link">&para;</a></h2>
-<p>Good candidates include:</p>
+
+<h1 id="interactive-apps">Interactive Apps<a class="headerlink" href="#interactive-apps" title="Permanent link">&para;</a></h1>
+<p>The portal's <strong>Interactive Apps</strong> area launches full desktop applications as
+Slurm jobs on the compute nodes. You get the real, software-center versions of
+the tools — pre-installed, pre-configured, and pointed at the cluster's
+storage. Log in through the <a href="../portal/">web portal</a> first.</p>
+<div class="admonition rule">
+<p class="admonition-title">The ground rules (they apply to every app)</p>
 <ul>
-<li>CUDA-enabled deep-learning training or inference</li>
-<li>GPU-enabled bioinformatics applications</li>
-<li>supported protein-structure or image-analysis workflows</li>
-<li>workloads benchmarked faster on V100 hardware</li>
+<li>Each launch is a <strong>Slurm job on a compute node</strong> — pick the cores,
+  memory, and walltime you genuinely need (walltime up to <strong>7 days</strong>).</li>
+<li><strong>One session per app</strong>: starting a new one ends the old one.</li>
+<li><strong>Closing the tab stops the session</strong> — save to <code>/home</code>, <code>/Fungel</code>, or
+  <code>/nfs_master</code> before you leave.</li>
+<li>Work on <code>/nvme</code> (BeeGFS scratch) is fastest, but scratch is <strong>not
+  backed up</strong> — copy results back to durable storage.</li>
 </ul>
-<p>Do not choose <code>gpu</code> because the node sounds more powerful. Compare runtime,
-throughput, and total resource occupancy against a CPU run.</p>
-<h2 id="the-allocation-contract">The allocation contract<a class="headerlink" href="#the-allocation-contract" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Request GPUs explicitly through Slurm.</li>
-<li>Request one GPU unless the software genuinely scales across two.</li>
-<li>Match CPU and memory requests to preprocessing needs.</li>
-<li>Keep unrelated CPU-only stages off the GPU allocation.</li>
-<li>Capture <code>nvidia-smi</code> and software-version information in diagnostic logs.</li>
-</ul>
-<div class="admonition warning">
-<p class="admonition-title">Visibility is a startup gate</p>
-<p>Both <code>/dev/nvidia0</code> and <code>/dev/nvidia1</code> must exist and both V100 devices must
-appear in <code>nvidia-smi</code> before <code>slurmd</code> returns <code>gpunode1</code> to service.</p>
 </div>
-<h2 id="feed-the-accelerator-efficiently">Feed the accelerator efficiently<a class="headerlink" href="#feed-the-accelerator-efficiently" title="Permanent link">&para;</a></h2>
-<p>Stage reusable or high-I/O temporary data to local <code>/DATA</code> when appropriate,
-then copy final outputs to shared storage. This reduces NFS pressure and keeps
-the GPU from waiting on avoidable data transfers.</p>
-<p><code>/DATA</code> is local working storage—not the durable source of truth and not a
-BeeGFS target.</p>
-<h2 id="after-driver-or-cuda-changes">After driver or CUDA changes<a class="headerlink" href="#after-driver-or-cuda-changes" title="Permanent link">&para;</a></h2>
-<p>Validate in this order:</p>
-<ol>
-<li>PCI devices are visible.</li>
-<li>NVIDIA kernel modules are loaded.</li>
-<li><code>nvidia-smi</code> reports both GPUs without errors.</li>
-<li>Slurm GRES configuration matches detected devices.</li>
-<li>A small scheduled GPU test succeeds.</li>
-<li>Only then allow production workloads.</li>
-</ol>
-<p>Why: checking <code>nvidia-smi</code> alone proves the driver can see hardware; a scheduled
-test proves users can access it through the actual Slurm path.</p>
-<h2 id="fair-use-outcome">Fair-use outcome<a class="headerlink" href="#fair-use-outcome" title="Permanent link">&para;</a></h2>
-<p>A good GPU job uses the accelerator substantially, releases it promptly, leaves
-reproducible logs, and does not make the next researcher clean its temporary
-data.</p>
+<h2 id="jupyterlab">JupyterLab<a class="headerlink" href="#jupyterlab" title="Permanent link">&para;</a></h2>
+<p>Notebook-based analysis (Python, R via kernels). Good for exploratory data
+work and pipelines you might later promote to a batch job.</p>
+<h2 id="vs-code-with-built-in-ai-assistants">VS Code (with built-in AI assistants)<a class="headerlink" href="#vs-code-with-built-in-ai-assistants" title="Permanent link">&para;</a></h2>
+<p>The full VS Code editor, with your modules available in the integrated
+terminal. Two AI assistants come <strong>pre-configured</strong> (Cline and Continue),
+wired to the cluster's Qwen 27B model — free, offline, nothing to set up.</p>
+<ul>
+<li><strong>Do not edit the assistants' API/model settings.</strong> The configuration is
+  site-managed; editing it only breaks your own session.</li>
+<li>If an assistant suddenly errors (e.g. mentions a cluster address refusing
+  to connect), or you disabled it: just <strong>start a new VS Code session</strong> — the
+  site configuration restores itself automatically.</li>
+<li>One VS Code session per user at a time; a stuck "Activating Extensions…"
+  window is fixed the same way — close the tab, launch again.</li>
+</ul>
+<h2 id="rstudio-server-with-posit-assistant">RStudio Server (with Posit Assistant)<a class="headerlink" href="#rstudio-server-with-posit-assistant" title="Permanent link">&para;</a></h2>
+<p>Full RStudio for R/Bioconductor work, with the <strong>Posit Assistant</strong> AI pane
+pre-wired to the same cluster Qwen 27B model. Form lets you choose cores and
+memory before launch.</p>
+<h2 id="deepseek-harness-agentic-coding-in-the-browser">DeepSeek Harness (agentic coding in the browser)<a class="headerlink" href="#deepseek-harness-agentic-coding-in-the-browser" title="Permanent link">&para;</a></h2>
+<p>A full agentic coding session in your browser: chat with an agent that reads
+and edits your files, runs commands, and iterates — with a <strong>model picker</strong>
+covering the whole cluster AI fleet (see <a href="../../ai/">AI models on the cluster</a>,
+from the fast everyday model to the 1-million-token DeepSeek V4.1).</p>
+<ul>
+<li>Generous walltime (up to 7 days) for long-running work; mobile-friendly.</li>
+<li>Treat it like any batch job: give it clear tasks and verify results —
+  agents make mistakes.</li>
+</ul>
+<h2 id="igv">IGV<a class="headerlink" href="#igv" title="Permanent link">&para;</a></h2>
+<p>The Integrative Genomics Viewer for genome visualization (BAM/VCF/BigWig),
+delivered through the portal's remote-desktop view. Point it at files on
+<code>/Fungel</code> or <code>/nfs_master</code>.</p>
+<h2 id="virtual-desktop">Virtual Desktop<a class="headerlink" href="#virtual-desktop" title="Permanent link">&para;</a></h2>
+<p>A generic openbox desktop with a terminal — for any X11 application that
+isn't covered above, and for trying things out. It is also a fallback if a
+specific app misbehaves.</p>
+<h2 id="ucsf-chimerax">UCSF ChimeraX<a class="headerlink" href="#ucsf-chimerax" title="Permanent link">&para;</a></h2>
+<p>Molecular-structure visualization (software rendering, so it runs on CPU
+nodes without a GPU). Load PDB/mmCIF files straight from the cluster's
+storage.</p>
+<h2 id="cryosparc-cryo-em-processing">CryoSPARC (cryo-EM processing)<a class="headerlink" href="#cryosparc-cryo-em-processing" title="Permanent link">&para;</a></h2>
+<p>CryoSPARC v5 for cryo-electron microscopy workflows. Each user gets their
+<strong>own CryoSPARC web account</strong> (the portal links straight to your instance);
+processing runs on the GPU node.</p>
+<ul>
+<li>CryoSPARC jobs <strong>share the GPUs</strong> with other cluster services. For long or
+  heavy GPU runs, coordinate with the administrator first so GPU time is
+  planned for everyone.</li>
+<li>Project management, particle picking, and refinement all happen in the web
+  UI — no local installation.</li>
+</ul>
+<h2 id="choosing-the-right-app">Choosing the right app<a class="headerlink" href="#choosing-the-right-app" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>You want to…</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Run notebooks / exploratory Python</td>
+<td>JupyterLab</td>
+</tr>
+<tr>
+<td>Edit code, run terminal commands, use AI help</td>
+<td>VS Code</td>
+</tr>
+<tr>
+<td>Do R / Bioconductor analysis</td>
+<td>RStudio</td>
+</tr>
+<tr>
+<td>Let an agent iterate on a coding task</td>
+<td>DeepSeek Harness</td>
+</tr>
+<tr>
+<td>Inspect genome tracks</td>
+<td>IGV</td>
+</tr>
+<tr>
+<td>Visualize a protein structure</td>
+<td>ChimeraX</td>
+</tr>
+<tr>
+<td>Process cryo-EM data</td>
+<td>CryoSPARC</td>
+</tr>
+<tr>
+<td>Anything else with a GUI</td>
+<td>Virtual Desktop</td>
+</tr>
+</tbody>
+</table>
 
 
 
@@ -1363,7 +1686,7 @@ data.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 26, 2026 21:46:03 IST">September 26, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 17:48:12 IST">December 1, 2026</span>
   </span>
 
     
@@ -1401,7 +1724,7 @@ data.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../slurm/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Reliable Slurm jobs">
+          <a href="../portal/" class="md-footer__link md-footer__link--prev" aria-label="Previous: The web portal (OnDemand)">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1411,20 +1734,20 @@ data.</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Reliable Slurm jobs
+                The web portal (OnDemand)
               </div>
             </div>
           </a>
         
         
           
-          <a href="../performance/" class="md-footer__link md-footer__link--next" aria-label="Next: Practical performance">
+          <a href="../../ai/" class="md-footer__link md-footer__link--next" aria-label="Next: AI models on the cluster">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Practical performance
+                AI models on the cluster
               </div>
             </div>
             <div class="md-footer__button md-icon">

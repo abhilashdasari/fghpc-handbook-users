@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software.">
+        <meta name="description" content="How to use the Functional Genomics Lab HPC cluster — accounts, jobs, storage, software, web apps and in-cluster AI.">
       
       
         <meta name="author" content="Functional Genomics Laboratory">
@@ -16,7 +16,7 @@
         <link rel="prev" href="../storage/">
       
       
-        <link rel="next" href="../gpu/">
+        <link rel="next" href="../performance/">
       
       
         
@@ -328,6 +328,8 @@
       
         
           
+        
+      
         
       
         
@@ -761,7 +763,7 @@
   <span class="md-ellipsis">
     
   
-    Using GPUs
+    The cluster's GPUs
   
 
     
@@ -770,6 +772,206 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_10" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../ai/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive & AI
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_10" id="__nav_2_10_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Interactive & AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/portal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The web portal (OnDemand)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive apps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interactive/x11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plot from any node (X11)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../software/ribodetector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RiboDetector (rRNA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -798,8 +1000,6 @@
       
         
       
-        
-      
     
     
     
@@ -816,7 +1016,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_10" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_11" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -838,14 +1038,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_2_10" id="__nav_2_10_label" tabindex="">
+              <label class="md-nav__link " for="__nav_2_11" id="__nav_2_11_label" tabindex="">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2_10">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -991,6 +1191,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-partitions-on-this-cluster" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The partitions on this cluster
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#a-trustworthy-job-requests-what-it-uses" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1006,6 +1217,17 @@
     <span class="md-ellipsis">
       
         Make every job auditable
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#if-a-job-needs-the-internet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If a job needs the internet
       
     </span>
   </a>
@@ -1049,34 +1271,6 @@
   
 </nav>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../gpu/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Responsible GPU use
-  
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -1219,6 +1413,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-partitions-on-this-cluster" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The partitions on this cluster
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#a-trustworthy-job-requests-what-it-uses" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1234,6 +1439,17 @@
     <span class="md-ellipsis">
       
         Make every job auditable
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#if-a-job-needs-the-internet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If a job needs the internet
       
     </span>
   </a>
@@ -1292,11 +1508,55 @@
 
 <h1 id="slurm-jobs-that-explain-themselves">Slurm Jobs That Explain Themselves<a class="headerlink" href="#slurm-jobs-that-explain-themselves" title="Permanent link">&para;</a></h1>
 <p>Slurm is not an inconvenience between a researcher and a server. It is the
-agreement that keeps shared CPUs, memory, and GPUs predictable.</p>
+agreement that keeps shared CPUs and memory predictable. The cluster's two
+GPUs are a separate story: they are reserved for the lab's AI service and are
+not Slurm resources at all (see <a href="../../cluster/gpu/">The cluster's GPUs</a>).</p>
 <h2 id="why-slurm-discipline-matters">Why Slurm discipline matters<a class="headerlink" href="#why-slurm-discipline-matters" title="Permanent link">&para;</a></h2>
 <p>Without the scheduler, one process can consume a node's memory, another can take
 all CPU threads, and neither user has a reliable record of what happened. With
 Slurm, resource ownership, logs, job state, and failure reasons are visible.</p>
+<p>Compute nodes accept job sessions only — you reach them through <code>master</code>,
+through the <a href="../../interactive/portal/">web portal</a>, or through a submitted job.</p>
+<h2 id="the-partitions-on-this-cluster">The partitions on this cluster<a class="headerlink" href="#the-partitions-on-this-cluster" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Partition</th>
+<th>What it's for</th>
+<th>Max job time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>compute</code> (default)</td>
+<td>your batch and science jobs</td>
+<td>7 days (168 h)</td>
+</tr>
+<tr>
+<td><code>interactive</code></td>
+<td>the web-portal apps (VS Code, Jupyter, RStudio, …) — the <a href="../../interactive/portal/">portal</a> creates them for you</td>
+<td>7 days (168 h)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Don't submit <code>interactive</code> jobs by hand</strong> — the portal manages them, with
+  their own quality-of-service rules.</li>
+<li><strong>No <code>gpu</code> partition, no <code>--gres</code></strong> — the two V100s are reserved for the
+  lab's AI service. Don't write <code>#SBATCH --gres=</code> lines: the job will never
+  start. Use the <a href="../../ai/">AI models</a> instead, or arrange GPU time
+  through the administrator (see <a href="../../cluster/gpu/">The cluster's GPUs</a>).</li>
+<li>Your job may land on any of the six compute hosts. <code>node4</code> and <code>node5</code> are
+  older machines with little or no local scratch that reach shared storage over
+  a 1 GbE link — you rarely need to constrain node choice, but if your job is
+  very I/O-heavy and wants the big local disks, prefer the big three:
+  <code>--nodelist=node1,node2,node3</code>.</li>
+<li>Graduate-student accounts run in a <strong>PhD queue with two tiers</strong> ("idle" and
+  "busy") that the scheduler flips automatically as load changes: when the
+  cluster is busy, idle jobs politely yield to busy ones. You configure
+  nothing — a long job that is <code>Priority</code>-pending during a crunch will start
+  again when the cluster relaxes.</li>
+</ul>
 <h2 id="a-trustworthy-job-requests-what-it-uses">A trustworthy job requests what it uses<a class="headerlink" href="#a-trustworthy-job-requests-what-it-uses" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1319,16 +1579,46 @@ Slurm, resource ownership, logs, job state, and failure reasons are visible.</p>
 </tr>
 <tr>
 <td>Time</td>
-<td>observed runtime plus uncertainty</td>
+<td>observed runtime plus uncertainty, within the 168 h (7 day) limit</td>
 <td>Huge time limits weaken queue planning</td>
-</tr>
-<tr>
-<td>GPU</td>
-<td>explicit accelerator need and count</td>
-<td><code>gpunode1</code> has only two shared V100 GPUs</td>
 </tr>
 </tbody>
 </table>
+<p>You get <strong>all</strong> the CPUs you request — the old failure mode where jobs
+plateaued at 64 threads is fixed. The per-node ceilings, for reference:</p>
+<table>
+<thead>
+<tr>
+<th>Nodes</th>
+<th>Max CPUs</th>
+<th style="text-align: right;">Max memory</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>node1–3</td>
+<td>120 threads (60 cores)</td>
+<td style="text-align: right;">~980 GB</td>
+</tr>
+<tr>
+<td>gpunode1</td>
+<td>64 CPUs</td>
+<td style="text-align: right;">280 GB</td>
+</tr>
+<tr>
+<td>node4</td>
+<td>24 CPUs</td>
+<td style="text-align: right;">35 GB</td>
+</tr>
+<tr>
+<td>node5</td>
+<td>32 CPUs</td>
+<td style="text-align: right;">105 GB</td>
+</tr>
+</tbody>
+</table>
+<p>Cluster-wide, 480 CPUs and 3.4 TB of RAM are scheduled across the six compute
+hosts.</p>
 <div class="admonition example">
 <p class="admonition-title">The thread-count contract</p>
 <p>If Slurm allocates 16 CPUs, configure the application for 16 threads. Asking
@@ -1346,8 +1636,30 @@ the node.</p>
 <li>exact application command and parameters</li>
 <li>stage-in, stage-out, and cleanup behavior</li>
 </ul>
+<p>The habits that keep jobs reliable:</p>
+<div class="highlight"><pre><span></span><code><span class="ch">#!/usr/bin/env bash</span>
+<span class="c1">#SBATCH --job-name=PROJECT-step</span>
+<span class="c1">#SBATCH --partition=compute</span>
+<span class="c1">#SBATCH --cpus-per-task=16</span>
+<span class="c1">#SBATCH --mem=64G</span>
+<span class="c1">#SBATCH --time=02:00:00</span>
+<span class="c1">#SBATCH --output=/nfs_master/projects/PROJECT/logs/step_%j.out</span>
+<span class="c1">#SBATCH --error=/nfs_master/projects/PROJECT/logs/step_%j.err</span>
+
+<span class="nb">set</span><span class="w"> </span>-euo<span class="w"> </span>pipefail<span class="w">   </span><span class="c1"># fail on errors, unset variables, and broken pipelines</span>
+</code></pre></div>
+<p>Then verify: <code>squeue -u "$USER"</code> while it runs, and <code>sacct -j JOB_ID</code> after it
+finishes, checking peak memory (<code>MaxRSS</code>) against what you requested.</p>
 <p>Keep the submitted script with the project even after the job finishes. Slurm
 logs explain execution; the script explains intent.</p>
+<h2 id="if-a-job-needs-the-internet">If a job needs the internet<a class="headerlink" href="#if-a-job-needs-the-internet" title="Permanent link">&para;</a></h2>
+<p>Jobs do <strong>not</strong> inherit your shell's proxy environment. If a step needs the
+outside world (a software download, remote annotations), export the proxy
+inside the script:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">http_proxy</span><span class="o">=</span>http://10.10.10.254:8888
+<span class="nb">export</span><span class="w"> </span><span class="nv">https_proxy</span><span class="o">=</span>http://10.10.10.254:8888
+</code></pre></div>
+<p>This works on every node.</p>
 <h2 id="read-state-before-reacting">Read state before reacting<a class="headerlink" href="#read-state-before-reacting" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1379,31 +1691,26 @@ logs explain execution; the script explains intent.</p>
 <td>The application may never have started</td>
 </tr>
 <tr>
-<td>GPU job sees no GPU</td>
-<td>Was a GPU actually requested?</td>
-<td>Login-shell visibility is not an allocation</td>
+<td>I/O feels slow on node4/node5</td>
+<td>Is the job bound to the 1 GbE path?</td>
+<td>Prefer <code>/nvme</code> for I/O-heavy work (see <a href="../storage/">Data placement</a>)</td>
 </tr>
 </tbody>
 </table>
+<p>The full pending-reason table (including <code>Priority</code> and QoS entries) and the
+day-to-day <code>squeue</code>/<code>sinfo</code>/<code>sacct</code> commands live on the
+<a href="../../slurm/">Running and watching jobs</a> page.</p>
 <h2 id="user-standard">User standard<a class="headerlink" href="#user-standard" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Test small inputs first.</li>
-<li>Submit through <code>compute</code> or <code>gpu</code> as appropriate.</li>
+<li>Submit to <code>compute</code> (the default); let the portal create <code>interactive</code> jobs — don't submit to that partition by hand.</li>
 <li>Monitor resource efficiency after representative runs.</li>
 <li>Adjust requests using evidence.</li>
 <li>Preserve the script and logs with results.</li>
 </ol>
-<h2 id="administrator-standard">Administrator standard<a class="headerlink" href="#administrator-standard" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Keep <code>master</code> responsive and free of production computation.</li>
-<li>Investigate <code>DOWN</code>, <code>DRAIN</code>, <code>INVALID_REG</code>, and repeated failures before
-  issuing <code>RESUME</code>.</li>
-<li>Keep <code>/etc/slurm/slurm.conf</code> consistent across the controller and workers.</li>
-<li>Validate MUNGE, time, network, mounts, and <code>slurmd</code> before blaming scheduling.</li>
-<li>Prefer simple partitions until a demonstrated policy requires complexity.</li>
-</ul>
 <p>The best scheduler configuration is not the most sophisticated one. It is the
 one users can request correctly and operators can explain under pressure.</p>
+
 
 
 
@@ -1424,7 +1731,7 @@ one users can request correctly and operators can explain under pressure.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 26, 2026 21:46:03 IST">September 26, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 17:48:12 IST">December 1, 2026</span>
   </span>
 
     
@@ -1479,13 +1786,13 @@ one users can request correctly and operators can explain under pressure.</p>
         
         
           
-          <a href="../gpu/" class="md-footer__link md-footer__link--next" aria-label="Next: Responsible GPU use">
+          <a href="../performance/" class="md-footer__link md-footer__link--next" aria-label="Next: Practical performance">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Responsible GPU use
+                Practical performance
               </div>
             </div>
             <div class="md-footer__button md-icon">
