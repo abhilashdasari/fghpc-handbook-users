@@ -1511,12 +1511,13 @@ plain browser.</p>
 </div>
 <h3 id="the-cluster-right-now">The cluster right now<a class="headerlink" href="#the-cluster-right-now" title="Permanent link">&para;</a></h3>
 <p><span class="hpc-pill hpc-pill--ok">Nightly evidence: 2026-12-02 · compute* up 6 idle interactive up 4 idle</span></p>
-<!-- generated 2026-12-02 10:52:11 by tools/site-refresh.sh — do not edit by hand -->
+<!-- generated 2026-12-02 14:16:08 by tools/site-refresh.sh — do not edit by hand -->
 
 <table>
 <thead>
 <tr>
 <th>Node</th>
+<th>Role</th>
 <th>CPUs to Slurm</th>
 <th>Memory to Slurm</th>
 <th>Partitions (state)</th>
@@ -1525,36 +1526,42 @@ plain browser.</p>
 <tbody>
 <tr>
 <td>gpunode1</td>
+<td>compute + AI service</td>
 <td>64</td>
 <td>280000 MB</td>
 <td>compute* (idle), interactive (idle)</td>
 </tr>
 <tr>
 <td>node1</td>
+<td>compute + BeeGFS storage</td>
 <td>120</td>
 <td>1003520 MB</td>
 <td>compute* (idle), interactive (idle)</td>
 </tr>
 <tr>
 <td>node2</td>
+<td>compute + BeeGFS storage</td>
 <td>120</td>
 <td>1003520 MB</td>
 <td>compute* (idle), interactive (idle)</td>
 </tr>
 <tr>
 <td>node3</td>
+<td>compute + BeeGFS storage</td>
 <td>120</td>
 <td>1003520 MB</td>
 <td>compute* (idle), interactive (idle)</td>
 </tr>
 <tr>
 <td>node4</td>
+<td>compute (1 GbE admin net)</td>
 <td>24</td>
 <td>35000 MB</td>
 <td>compute* (idle)</td>
 </tr>
 <tr>
 <td>node5</td>
+<td>compute (1 GbE admin net)</td>
 <td>32</td>
 <td>105000 MB</td>
 <td>compute* (idle)</td>
@@ -1599,7 +1606,7 @@ plain browser.</p>
 <tr>
 <td>/home</td>
 <td>3.4T</td>
-<td>271G</td>
+<td>261G</td>
 <td>8%</td>
 </tr>
 </tbody>
