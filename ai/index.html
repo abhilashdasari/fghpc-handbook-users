@@ -1275,6 +1275,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="The models">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-those-two-numbers-mean" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What those two numbers mean
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1371,6 +1388,7 @@ use <strong>free, with no API keys and no setup</strong>. You meet them in three
 <th>Model</th>
 <th>Good for</th>
 <th>Context</th>
+<th>Speed (prefill → decode)</th>
 <th>Availability</th>
 </tr>
 </thead>
@@ -1380,6 +1398,7 @@ use <strong>free, with no API keys and no setup</strong>. You meet them in three
 <td>Qwen 3.8 27B</td>
 <td>Everyday coding, chat, data questions — the workhorse</td>
 <td>192k</td>
+<td>732 → 117 tok/s</td>
 <td>Always on — answers instantly</td>
 </tr>
 <tr>
@@ -1387,6 +1406,7 @@ use <strong>free, with no API keys and no setup</strong>. You meet them in three
 <td>Qwen 3.8 Flash-Next 125B</td>
 <td>Long documents, big prompts, heavier reasoning</td>
 <td>256k</td>
+<td>230 → 129 tok/s</td>
 <td>Always on</td>
 </tr>
 <tr>
@@ -1394,6 +1414,7 @@ use <strong>free, with no API keys and no setup</strong>. You meet them in three
 <td>DeepSeek V4.1</td>
 <td>The hardest reasoning; extremely long context (entire codebases, big papers)</td>
 <td><strong>1M</strong></td>
+<td>52 → 41 tok/s</td>
 <td>On demand — first use wakes it, ≈ 5 min (it uses both GPUs)</td>
 </tr>
 <tr>
@@ -1401,6 +1422,7 @@ use <strong>free, with no API keys and no setup</strong>. You meet them in three
 <td>Hy4-Flash</td>
 <td>Mid-size tasks that need a quick, compact model</td>
 <td>48k</td>
+<td>58 → 9 tok/s *</td>
 <td>On demand — ≈ 1 min</td>
 </tr>
 <tr>
@@ -1408,6 +1430,7 @@ use <strong>free, with no API keys and no setup</strong>. You meet them in three
 <td>Carbon-X (DNA/bio specialist)</td>
 <td>Sequence analysis: rRNA detection, genome/bio questions</td>
 <td>40k</td>
+<td>963 → 51 tok/s</td>
 <td>On demand — 1–2 min</td>
 </tr>
 <tr>
@@ -1415,6 +1438,7 @@ use <strong>free, with no API keys and no setup</strong>. You meet them in three
 <td>Inkling 2 Mini</td>
 <td>General work with long context</td>
 <td>128k</td>
+<td>1041 → 74 tok/s</td>
 <td>On demand</td>
 </tr>
 <tr>
@@ -1422,6 +1446,7 @@ use <strong>free, with no API keys and no setup</strong>. You meet them in three
 <td>Gemma 4 (26B and 31B)</td>
 <td>Fast, lighter tasks</td>
 <td>128k / 64k</td>
+<td>1772 → 225 tok/s (26B)</td>
 <td>On demand — seconds to a minute</td>
 </tr>
 <tr>
@@ -1429,12 +1454,36 @@ use <strong>free, with no API keys and no setup</strong>. You meet them in three
 <td>Router (auto)</td>
 <td>Not sure? It picks the least-loaded model for your request</td>
 <td>192k</td>
+<td>whatever lane it picks</td>
 <td>Always on (routes to the others)</td>
 </tr>
 </tbody>
 </table>
 <p><strong>HPC Auto</strong> is the sensible default: it serves the always-on models first and
 only wakes a sleeping one when your request needs it.</p>
+<h3 id="what-those-two-numbers-mean">What those two numbers mean<a class="headerlink" href="#what-those-two-numbers-mean" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Prefill</strong> — how fast the model <em>reads</em> your prompt (tokens per second).
+  This is what you wait for before the first word of the answer appears.
+  Long prompts and big pasted files are dominated by this number.</li>
+<li><strong>Decode</strong> — how fast it <em>writes</em> the answer (tokens per second). This is
+  what a long generation feels like.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">How these were measured</p>
+<p>Every model was benchmarked on the cluster on <strong>2026-11-30</strong> through the
+same router the portal uses: a fixed ~520-token prompt, an 8-token request
+to measure prefill and a 128-token request to measure decode, each lane
+woken, measured and put back to sleep. Numbers are for <strong>short context</strong> —
+real speed varies with context length, how loaded the machine is, and
+whether the lane had just woken up. Treat them as a ranking, not a
+guarantee.</p>
+<p>* <strong>Hy4-Flash</strong> was measured as a one-GPU lane. It was reconfigured on
+2026-12-01 to use <strong>both GPUs with speculative decoding active</strong>, and a
+first A/B on that configuration measured ≈127 tok/s prefill at a 4k prompt
+— a full re-measurement of the new configuration is still pending, so the
+table keeps the conservative measured figure.</p>
+</div>
 <h2 id="why-the-first-response-can-be-slow">Why the first response can be slow<a class="headerlink" href="#why-the-first-response-can-be-slow" title="Permanent link">&para;</a></h2>
 <p>The GPU-resident models <strong>sleep when idle</strong> — this keeps the GPUs responsive
 for the AI service and available for CryoSPARC. The first request wakes the
@@ -1508,7 +1557,7 @@ awake for a while after use.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 17:48:12 IST">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 2, 2026 10:53:33 IST">December 2, 2026</span>
   </span>
 
     

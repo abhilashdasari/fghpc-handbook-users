@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#local-worker-storage" class="md-skip">
+        <a href="#node-disks-and-scratch" class="md-skip">
           Skip to content
         </a>
       
@@ -752,10 +752,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#node-by-node" class="md-nav__link">
+  <a href="#the-four-big-node-disks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Node by node
+        The four big node disks
       
     </span>
   </a>
@@ -763,10 +763,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-local-buys-you" class="md-nav__link">
+  <a href="#beegfs-scratch-nvme-and-nvme_vf" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What "local" buys you
+        BeeGFS scratch: /nvme and /nvme_vf
       
     </span>
   </a>
@@ -785,10 +785,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#check-whats-free-on-a-node" class="md-nav__link">
+  <a href="#check-what-is-free-before-you-start" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Check what's free on a node
+        Check what is free before you start
       
     </span>
   </a>
@@ -796,21 +796,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#device-to-mount-mapping-admin" class="md-nav__link">
+  <a href="#device-to-mount-mapping-admin-live-verified-2026-12-02" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Device-to-mount mapping (admin)
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#gpunode1-node4-backing-detail" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        gpunode1 / node4 backing detail
+        Device-to-mount mapping (admin, live-verified 2026-12-02)
       
     </span>
   </a>
@@ -1380,10 +1369,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#node-by-node" class="md-nav__link">
+  <a href="#the-four-big-node-disks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Node by node
+        The four big node disks
       
     </span>
   </a>
@@ -1391,10 +1380,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-local-buys-you" class="md-nav__link">
+  <a href="#beegfs-scratch-nvme-and-nvme_vf" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What "local" buys you
+        BeeGFS scratch: /nvme and /nvme_vf
       
     </span>
   </a>
@@ -1413,10 +1402,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#check-whats-free-on-a-node" class="md-nav__link">
+  <a href="#check-what-is-free-before-you-start" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Check what's free on a node
+        Check what is free before you start
       
     </span>
   </a>
@@ -1424,21 +1413,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#device-to-mount-mapping-admin" class="md-nav__link">
+  <a href="#device-to-mount-mapping-admin-live-verified-2026-12-02" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Device-to-mount mapping (admin)
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#gpunode1-node4-backing-detail" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        gpunode1 / node4 backing detail
+        Device-to-mount mapping (admin, live-verified 2026-12-02)
       
     </span>
   </a>
@@ -1460,71 +1438,205 @@
                 
                   
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <a href="../../tags/#tag:current" class="md-tag">Current</a>
+      
+    
+      
+      
+      
+      
+        <a href="../../tags/#tag:researcher" class="md-tag">Researcher</a>
+      
+    
+      
+      
+      
+      
+        <a href="../../tags/#tag:storage" class="md-tag">Storage</a>
+      
+    
+  </nav>
 
 
-<h1 id="local-worker-storage">Local Worker Storage<a class="headerlink" href="#local-worker-storage" title="Permanent link">&para;</a></h1>
-<p>Worker-local storage accelerates jobs and absorbs temporary I/O. It is visible
-only on that host and is not automatically copied to shared storage.</p>
-<div class="admonition danger">
-<p class="admonition-title">Local means local</p>
-<p>A result left only under <code>/DATA</code> or <code>/NVME_DATA*</code> can become unavailable when
-that worker is down and may be lost during repair, reformatting, or cleanup.</p>
-</div>
-<h2 id="node-by-node">Node by node<a class="headerlink" href="#node-by-node" title="Permanent link">&para;</a></h2>
+
+<h1 id="node-disks-and-scratch">Node Disks and Scratch<a class="headerlink" href="#node-disks-and-scratch" title="Permanent link">&para;</a></h1>
+<p>Two different things accelerate a job, and they behave very differently.
+Getting them right is the difference between a workflow that finishes and one
+that has to be re-run.</p>
 <table>
 <thead>
 <tr>
-<th>Host</th>
-<th>Local storage</th>
+<th>You want</th>
+<th>Use</th>
+<th>Reachable from</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>node1</code> – <code>node3</code></td>
-<td><code>/DATA</code> (~73 TB) + <code>/NVME_DATA1</code> (~3.5 TB) + <code>/NVME_DATA2</code> (~3.5 TB) + <code>/NVME_DATA3</code> (~0.9 TB) + OS disk (~0.9 TB, not for data)</td>
+<td>Fast, shared, throwaway intermediates</td>
+<td><code>/nvme</code> (21 TB) or <code>/nvme_vf</code> (2.7 TB)</td>
+<td>every node</td>
 </tr>
 <tr>
-<td><code>gpunode1</code></td>
-<td><code>/DATA</code> (7.3 TB) — no NVMe devices</td>
+<td>Bulk working data on a big disk</td>
+<td><code>/DATA</code> locally, or <code>/mnt/&lt;node&gt;_data</code> from any node</td>
+<td>every node</td>
 </tr>
 <tr>
-<td><code>node4</code></td>
-<td><code>/DATA</code> (548 GB) on a single disk — no NVMe tier</td>
-</tr>
-<tr>
-<td><code>node5</code></td>
-<td><strong>none</strong> — stage everything on <code>/nvme</code> or the other nodes' <code>/DATA</code></td>
+<td>The raw NVMe drives behind BeeGFS</td>
+<td><strong>nothing — never used directly</strong></td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
-<p>On node4 and node5 you can also mount the other nodes' <code>/DATA</code> (they are
-exported over the admin network) — useful for reading data a big-three node
-wrote, but at 1 GbE speed: for heavy I/O prefer <code>/nvme</code>.</p>
-<h2 id="what-local-buys-you">What "local" buys you<a class="headerlink" href="#what-local-buys-you" title="Permanent link">&para;</a></h2>
-<ul>
-<li>NVMe (<code>/NVME_DATA1–3</code>): the lowest-latency space on the node — put the
-  hottest intermediate (sorting, indexing) here.</li>
-<li><code>/DATA</code> (big disk): bulk staging that doesn't need NVMe speed.</li>
-<li>Everything local is <strong>single-node</strong>: pin the job (<code>--nodelist=host</code>) or the
-  job may land somewhere the files don't exist.</li>
-</ul>
+<h2 id="the-four-big-node-disks">The four big node disks<a class="headerlink" href="#the-four-big-node-disks" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Disk</th>
+<th style="text-align: right;">Size</th>
+<th>Mounted locally as</th>
+<th>Mounted everywhere as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>node1</td>
+<td style="text-align: right;">73 TB</td>
+<td><code>/DATA</code></td>
+<td><code>/mnt/node1_data</code></td>
+</tr>
+<tr>
+<td>node2</td>
+<td style="text-align: right;">73 TB</td>
+<td><code>/DATA</code></td>
+<td><code>/mnt/node2_data</code></td>
+</tr>
+<tr>
+<td>node3</td>
+<td style="text-align: right;">73 TB</td>
+<td><code>/DATA</code></td>
+<td><code>/mnt/node3_data</code></td>
+</tr>
+<tr>
+<td>gpunode1</td>
+<td style="text-align: right;">7.3 TB</td>
+<td><code>/DATA</code></td>
+<td><code>/mnt/gpunode1_data</code></td>
+</tr>
+<tr>
+<td>node4</td>
+<td style="text-align: right;">548 GB</td>
+<td><code>/DATA</code></td>
+<td><strong>local only</strong> (not exported)</td>
+</tr>
+<tr>
+<td>node5</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+<td>has no disk of its own</td>
+</tr>
+</tbody>
+</table>
+<p>All four big disks are NFS-exported and mounted on <strong>every</strong> node, so a job
+on node3 can read a dataset that lives on node1's disk:</p>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>/mnt/<span class="w">                      </span><span class="c1"># node1_data  node2_data  node3_data  gpunode1_data</span>
+df<span class="w"> </span>-hT<span class="w"> </span>/mnt/*_data<span class="w">            </span><span class="c1"># live free space on each</span>
+</code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">Local vs remote, in practice</p>
+<p><code>/DATA</code> on the node you are running on is a local disk — fastest.
+<code>/mnt/node2_data</code> from node1 crosses the storage network (still fast).
+From <code>node4</code>/<code>node5</code> everything, including their own <code>/DATA</code>, travels the
+1 GbE admin link — for heavy I/O prefer <code>/nvme</code>.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Private by design</p>
+<p><code>/DATA</code> and the <code>/mnt/*_data</code> mounts are mode <code>1731</code>: the top level cannot
+be listed and other people's directories are invisible to you. Create your
+own directory once and work inside it:</p>
+<div class="highlight"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>/mnt/node1_data/USERNAME/myproject
+</code></pre></div>
+<p>That is privacy between users, not a broken mount.</p>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">Local means one machine</p>
+<p>A <code>/DATA</code> disk exists on one physical host. If that host is down the disk
+is unreachable, and data on it can be lost during repair or reformatting.
+It is <strong>not</strong> backed up and <strong>not</strong> synchronised anywhere. Keep the durable
+copy on <code>/Fungel</code> or <code>/nfs_master</code>, and pin a job to a specific node
+(<code>--nodelist=node2</code>) only when you genuinely need that node's disk.</p>
+</div>
+<h2 id="beegfs-scratch-nvme-and-nvme_vf">BeeGFS scratch: <code>/nvme</code> and <code>/nvme_vf</code><a class="headerlink" href="#beegfs-scratch-nvme-and-nvme_vf" title="Permanent link">&para;</a></h2>
+<p>This is the tier to use for the hot middle of a pipeline — alignment output,
+sorting, temporary BAM/CRAM, index building.</p>
+<table>
+<thead>
+<tr>
+<th>Filesystem</th>
+<th>Built from (per node1–3)</th>
+<th style="text-align: right;">Cluster capacity</th>
+<th>Character</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/nvme</code></td>
+<td><code>/NVME_DATA1</code> + <code>/NVME_DATA2</code> (3.5 TB each)</td>
+<td style="text-align: right;"><strong>21 TB</strong></td>
+<td>big, fast, general scratch</td>
+</tr>
+<tr>
+<td><code>/nvme_vf</code></td>
+<td><code>/NVME_DATA3</code> (916 GB)</td>
+<td style="text-align: right;"><strong>2.7 TB</strong></td>
+<td>smaller, fastest tier</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition important">
+<p class="admonition-title">Never use <code>/NVME_DATA1–3</code></p>
+<p>Those three mounts are the <strong>inside</strong> of BeeGFS: the parallel filesystem
+stores its data there. They are not user storage and nobody writes to them
+— writing behind the filesystem's back can corrupt it. Everything fast goes
+through <code>/nvme</code> and <code>/nvme_vf</code>, which is the same hardware presented
+properly.</p>
+</div>
+<div class="admonition info">
+<p class="admonition-title">Old scratch from before BeeGFS</p>
+<p>A handful of personal directories still sit on the raw <code>/NVME_DATA3</code> mount
+from the pre-BeeGFS days. They are <strong>not</strong> visible under <code>/nvme_vf</code>. Ask
+the administrator if you are hunting for old data.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Scratch is disposable</p>
+<p><code>/nvme</code> and <code>/nvme_vf</code> are never backed up and may be purged. Copy results
+back to <code>/Fungel</code> or <code>/nfs_master</code> before you finish.</p>
+</div>
 <h2 id="the-safe-job-pattern">The safe job pattern<a class="headerlink" href="#the-safe-job-pattern" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>1. Create a job-specific local directory (include the job name/id).
-2. Copy or link the required shared inputs from /nvme or NFS.
-3. Run high-I/O stages locally.
+<div class="highlight"><pre><span></span><code>1. Create a job-specific directory, named with the Slurm job ID.
+2. Copy or link the shared inputs you need.
+3. Run the high-I/O stages on /nvme (or the local /DATA of your node).
 4. Verify final outputs.
-5. Copy final outputs and logs to shared storage.
-6. Remove local temporary data only after successful stage-out.
+5. Copy final outputs and logs to durable storage (/Fungel or /nfs_master).
+6. Remove the local temporary data only after a successful stage-out.
 </code></pre></div>
-<p>Include the Slurm job ID in scratch directory names to prevent two jobs from
-using the same path.</p>
-<h2 id="check-whats-free-on-a-node">Check what's free on a node<a class="headerlink" href="#check-whats-free-on-a-node" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>df<span class="w"> </span>-hT<span class="w"> </span>/DATA<span class="w"> </span>/NVME_DATA1<span class="w"> </span>/NVME_DATA2<span class="w"> </span>/NVME_DATA3<span class="w">   </span><span class="c1"># on node1–3</span>
-df<span class="w"> </span>-hT<span class="w"> </span>/DATA<span class="w">                                         </span><span class="c1"># on gpunode1 / node4</span>
-findmnt<span class="w"> </span>-T<span class="w"> </span>/DATA
+<p>Include the Slurm job ID in scratch directory names so two of your jobs never
+share a path.</p>
+<h2 id="check-what-is-free-before-you-start">Check what is free before you start<a class="headerlink" href="#check-what-is-free-before-you-start" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>df<span class="w"> </span>-hT<span class="w"> </span>/nvme<span class="w"> </span>/nvme_vf<span class="w">          </span><span class="c1"># the scratch tier, from any node</span>
+df<span class="w"> </span>-hT<span class="w"> </span>/DATA<span class="w">                   </span><span class="c1"># this node's own disk (node1–4, gpunode1)</span>
+df<span class="w"> </span>-hT<span class="w"> </span>/mnt/*_data<span class="w">             </span><span class="c1"># all four big disks, from any node</span>
+findmnt<span class="w"> </span>-T<span class="w"> </span>/nvme<span class="w">               </span><span class="c1"># prove BeeGFS is mounted</span>
 </code></pre></div>
-<p>Utilisation changes with everyone's workloads — check right before a large
-local job, and prefer <code>/nvme</code> if a node-local disk is more than ~80 % full.</p>
+<p>Utilisation moves with everyone's workloads. If the disk you planned for is
+above ~80 % full, prefer <code>/nvme</code> or a different <code>/mnt/&lt;node&gt;_data</code>.</p>
 
 
 
@@ -1546,7 +1658,7 @@ local job, and prefer <code>/nvme</code> if a node-local disk is more than ~80 %
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 17:48:12 IST">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 2, 2026 10:53:33 IST">December 2, 2026</span>
   </span>
 
     
